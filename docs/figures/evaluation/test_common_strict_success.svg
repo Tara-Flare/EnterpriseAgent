@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#222">Formal Test: Common Subset Strict Task Success Rate</text>
+<text x="450.0" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">Same 37 tasks per system (148 scored records); derived from test-e2e-v1 / test-judge-v3</text>
+<line x1="80" y1="360.0" x2="870" y2="360.0" stroke="#e5e5e5"/>
+<text x="70" y="364.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">0.0%</text>
+<line x1="80" y1="292.5" x2="870" y2="292.5" stroke="#e5e5e5"/>
+<text x="70" y="296.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">25.0%</text>
+<line x1="80" y1="225.0" x2="870" y2="225.0" stroke="#e5e5e5"/>
+<text x="70" y="229.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">50.0%</text>
+<line x1="80" y1="157.5" x2="870" y2="157.5" stroke="#e5e5e5"/>
+<text x="70" y="161.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">75.0%</text>
+<line x1="80" y1="90.0" x2="870" y2="90.0" stroke="#e5e5e5"/>
+<text x="70" y="94.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">100.0%</text>
+<line x1="80" y1="360" x2="870" y2="360" stroke="#333"/>
+<text x="178.8" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222">Naive RAG</text>
+<rect x="148.8" y="141.1" width="60.0" height="218.9" fill="#4C78A8"/>
+<text x="178.8" y="136.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222">81.1%</text>
+<text x="376.2" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222">Advanced RAG</text>
+<rect x="346.2" y="163.0" width="60.0" height="197.0" fill="#4C78A8"/>
+<text x="376.2" y="158.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222">73.0%</text>
+<text x="573.8" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222">Single Agent</text>
+<rect x="543.8" y="155.7" width="60.0" height="204.3" fill="#4C78A8"/>
+<text x="573.8" y="150.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222">75.7%</text>
+<text x="771.2" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222">Agentic RAG</text>
+<rect x="741.2" y="170.3" width="60.0" height="189.7" fill="#4C78A8"/>
+<text x="771.2" y="165.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222">70.3%</text>
+<text x="450.0" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">计划分母为每系统 37 个 Common 任务。</text>
+</svg>

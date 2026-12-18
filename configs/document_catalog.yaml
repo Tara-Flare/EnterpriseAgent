@@ -1,0 +1,606 @@
+# 企业知识库文档规划目录
+# 每个部门 5 份，共 25 份；其中 HR-001、ADM-001、FIN-001 为已有种子文档。
+# 业务数值不在本文件重复定义，通过 fact_refs 引用 configs/company.yaml。
+
+documents:
+  - document_id: HR-001
+    title: 员工职级管理制度
+    department: hr
+    category: policy
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [FIN-001]
+    seed: true
+    topic: 员工职级划分与职级应用
+    audience: 全体员工与管理者
+    fact_scopes: [career, roles]
+    fact_refs: []
+    planned_sections:
+      - 制度目的
+      - 员工职级划分
+      - 职级应用
+      - 制度依据
+      - 附则
+    key_points:
+      - 说明 P1-P8 职级与三个职级组
+      - 职级用于差旅标准、审批流程与数据权限
+      - 引用 FIN-001 与 ADM-001
+
+  - document_id: HR-002
+    title: 员工入职与试用期管理制度
+    department: hr
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [HR-001, ADM-004]
+    seed: false
+    topic: 新员工入职办理、试用期管理与转正评估
+    audience: 新员工、直属主管与人事部
+    fact_scopes: [company, policies]
+    fact_refs:
+      - policies.hr.probation_months
+    planned_sections:
+      - 入职准备
+      - 入职办理流程
+      - 试用期管理
+      - 转正评估
+      - 附则
+    key_points:
+      - 入职材料与账号开通
+      - 试用期目标与导师安排
+      - 转正评估节点与结果处理
+
+  - document_id: HR-003
+    title: 考勤与请假管理制度
+    department: hr
+    category: policy
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [HR-002, ADM-001]
+    seed: false
+    topic: 工作时间、请假类型、加班调休与异常考勤
+    audience: 全体员工
+    fact_scopes: [attendance, policies]
+    fact_refs:
+      - attendance.work_start
+      - attendance.work_end
+      - policies.hr.annual_leave_days
+    planned_sections:
+      - 考勤规则
+      - 请假类型与流程
+      - 加班与调休
+      - 异常考勤处理
+      - 附则
+    key_points:
+      - 工作时间与午休安排
+      - 年假、事假、病假等请假流程
+      - 异常考勤补录与审批
+
+  - document_id: HR-004
+    title: 绩效考核管理制度
+    department: hr
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [HR-001, HR-005]
+    seed: false
+    topic: 绩效目标、考核周期、评估流程与结果应用
+    audience: 全体员工与管理者
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.hr.performance_cycle
+    planned_sections:
+      - 考核目的与原则
+      - 考核周期与指标
+      - 绩效评估流程
+      - 结果应用
+      - 附则
+    key_points:
+      - 目标设定与过程反馈
+      - 自评、主管评估与校准
+      - 绩效结果与改进计划
+
+  - document_id: HR-005
+    title: 员工培训与职业发展制度
+    department: hr
+    category: manual
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [HR-001, HR-004]
+    seed: false
+    topic: 培训体系、培训申请、职业发展通道与培训评估
+    audience: 全体员工与管理者
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.hr.training_hours_per_year
+    planned_sections:
+      - 培训体系
+      - 培训申请与审批
+      - 职业发展通道
+      - 培训记录与评估
+      - 附则
+    key_points:
+      - 新员工培训与在岗培训
+      - 年度培训时长要求
+      - 职级晋升与能力发展
+
+  - document_id: FIN-001
+    title: 差旅费用管理制度
+    department: finance
+    category: policy
+    version: "2.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [HR-001, ADM-001]
+    seed: true
+    topic: 差旅住宿标准、金额计算、审批与报销材料
+    audience: 全体员工与管理者
+    fact_scopes: [travel]
+    fact_refs: []
+    planned_sections:
+      - 制度目的
+      - 住宿标准
+      - 金额计算规则
+      - 出差审批
+      - 报销材料
+      - 附则
+    key_points:
+      - 各城市分职级住宿标准
+      - 住宿报销上限计算规则
+      - 审批流程与报销材料
+
+  - document_id: FIN-002
+    title: 日常费用报销管理制度
+    department: finance
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [FIN-001, FIN-005, ADM-001]
+    seed: false
+    topic: 非差旅日常费用的报销范围、流程与时限
+    audience: 全体员工
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.finance.reimbursement_deadline_days
+      - policies.finance.accepted_invoice_types
+    planned_sections:
+      - 适用范围
+      - 报销流程
+      - 报销时限
+      - 审批要求
+      - 附则
+    key_points:
+      - 日常费用报销范围与凭证要求
+      - 报销提交与审批流程
+      - 报销时限与逾期处理
+
+  - document_id: FIN-003
+    title: 采购与付款管理制度
+    department: finance
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [FIN-004, FIN-005]
+    seed: false
+    topic: 采购申请、供应商比价、付款审批与合同发票
+    audience: 采购申请人、部门负责人与财务部
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.finance.purchase_approval_threshold_cny
+    planned_sections:
+      - 采购申请
+      - 供应商与比价
+      - 付款审批
+      - 合同与发票
+      - 附则
+    key_points:
+      - 采购申请与预算校验
+      - 供应商选择与比价要求
+      - 付款审批权限与凭证
+
+  - document_id: FIN-004
+    title: 预算管理制度
+    department: finance
+    category: policy
+    version: "1.0"
+    allowed_roles: [manager, admin]
+    related_documents: [FIN-003, FIN-002]
+    seed: false
+    topic: 预算编制、审批、执行、调整与监督
+    audience: 部门负责人、管理层与财务部
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.finance.budget_cycle
+    planned_sections:
+      - 预算编制
+      - 预算审批
+      - 预算执行与调整
+      - 预算监督
+      - 附则
+    key_points:
+      - 年度预算编制口径
+      - 预算审批与下达
+      - 预算执行分析与调整
+
+  - document_id: FIN-005
+    title: 发票与税务管理制度
+    department: finance
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [FIN-002, FIN-003]
+    seed: false
+    topic: 发票类型、开具要求、进项税管理与税务申报配合
+    audience: 全体员工与财务部
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.finance.accepted_invoice_types
+    planned_sections:
+      - 发票类型
+      - 发票开具要求
+      - 进项税管理
+      - 税务申报配合
+      - 附则
+    key_points:
+      - 可接受发票类型
+      - 发票信息与查验要求
+      - 税务资料留存与配合
+
+  - document_id: ADM-001
+    title: 出差审批管理制度
+    department: admin
+    category: policy
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [HR-001]
+    seed: true
+    topic: 出差申请要求与职级对应审批流程
+    audience: 全体员工与管理者
+    fact_scopes: [travel]
+    fact_refs: []
+    planned_sections:
+      - 出差申请要求
+      - 职级对应审批流程
+      - 制度依据
+      - 附则
+    key_points:
+      - 出差申请内容
+      - 各职级审批节点
+      - 未审批出差费用处理
+
+  - document_id: ADM-002
+    title: 办公用品与固定资产管理制度
+    department: admin
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [ADM-003, FIN-003]
+    seed: false
+    topic: 办公用品申领、固定资产登记、盘点与处置
+    audience: 全体员工与行政部
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.admin.office_supply_monthly_limit_cny
+      - policies.admin.asset_inventory_cycle
+    planned_sections:
+      - 办公用品申领
+      - 固定资产登记
+      - 资产盘点
+      - 资产处置
+      - 附则
+    key_points:
+      - 办公用品月度申领额度
+      - 固定资产标签与责任归属
+      - 定期盘点与报废处置
+
+  - document_id: ADM-003
+    title: 会议室与访客管理制度
+    department: admin
+    category: manual
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [ADM-002]
+    seed: false
+    topic: 会议室预订、使用规范、访客登记与接待
+    audience: 全体员工与行政部
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.admin.meeting_room_advance_minutes
+    planned_sections:
+      - 会议室预订
+      - 会议室使用规范
+      - 访客登记
+      - 访客接待
+      - 附则
+    key_points:
+      - 提前预订时间要求
+      - 会议室设备与卫生管理
+      - 访客登记与陪同要求
+
+  - document_id: ADM-004
+    title: 员工福利与后勤保障制度
+    department: admin
+    category: policy
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [HR-002, ADM-002]
+    seed: false
+    topic: 福利项目、后勤服务、申领流程与特殊情形
+    audience: 全体员工与行政部
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.admin.wellness_allowance_cny
+    planned_sections:
+      - 福利项目
+      - 后勤服务
+      - 申领流程
+      - 特殊情形处理
+      - 附则
+    key_points:
+      - 年度健康福利额度
+      - 办公环境与后勤支持
+      - 福利申领与异常处理
+
+  - document_id: ADM-005
+    title: 印章与合同管理制度
+    department: admin
+    category: policy
+    version: "1.0"
+    allowed_roles: [manager, admin]
+    related_documents: [FIN-003, IT-001]
+    seed: false
+    topic: 印章保管、用印申请、合同评审与归档
+    audience: 管理者、合同经办人与行政部
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.admin.contract_review_days
+    planned_sections:
+      - 印章种类与保管
+      - 用印申请流程
+      - 合同评审
+      - 合同归档
+      - 附则
+    key_points:
+      - 印章分类与保管责任
+      - 用印审批与登记
+      - 合同评审时限与归档
+
+  - document_id: IT-001
+    title: 账号与权限管理制度
+    department: it
+    category: policy
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [IT-002, ADM-005]
+    seed: false
+    topic: 账号申请、权限审批、密码认证与账号回收
+    audience: 全体员工与 IT 部
+    fact_scopes: [policies, roles]
+    fact_refs:
+      - policies.it.password_rotation_days
+    planned_sections:
+      - 账号申请
+      - 权限审批
+      - 密码与认证
+      - 账号回收
+      - 附则
+    key_points:
+      - 账号开通与实名要求
+      - 最小权限原则与审批
+      - 密码轮换与离职回收
+
+  - document_id: IT-002
+    title: 研发环境与代码管理制度
+    department: it
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [IT-001, IT-005]
+    seed: false
+    topic: 研发环境、代码仓库、代码评审与分支合并
+    audience: 研发人员与 IT 部
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.it.release_window
+    planned_sections:
+      - 研发环境
+      - 代码仓库管理
+      - 代码评审
+      - 分支与合并
+      - 附则
+    key_points:
+      - 开发、测试与生产环境隔离
+      - 代码评审与合并要求
+      - 发布窗口与变更配合
+
+  - document_id: IT-003
+    title: 数据备份与恢复管理制度
+    department: it
+    category: technical
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [IT-005, IT-001]
+    seed: false
+    topic: 备份范围、备份策略、恢复流程与演练检查
+    audience: IT 运维人员与系统负责人
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.it.backup_frequency
+      - policies.it.backup_retention_days
+    planned_sections:
+      - 备份范围
+      - 备份策略
+      - 恢复流程
+      - 演练与检查
+      - 附则
+    key_points:
+      - 关键数据与系统备份范围
+      - 备份频率与保留周期
+      - 恢复演练与记录
+
+  - document_id: IT-004
+    title: 终端设备与网络使用规范
+    department: it
+    category: manual
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [IT-001, IT-003]
+    seed: false
+    topic: 终端设备管理、网络接入、安全使用与违规处理
+    audience: 全体员工
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.it.password_rotation_days
+    planned_sections:
+      - 终端设备管理
+      - 网络接入
+      - 安全使用规范
+      - 违规处理
+      - 附则
+    key_points:
+      - 公司设备与个人设备使用边界
+      - 网络接入与认证要求
+      - 安全事件与违规处理
+
+  - document_id: IT-005
+    title: 系统上线与变更管理制度
+    department: it
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [IT-002, IT-003]
+    seed: false
+    topic: 变更申请、变更评审、上线回滚与变更记录
+    audience: 研发、测试、运维与系统负责人
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.it.release_window
+    planned_sections:
+      - 变更申请
+      - 变更评审
+      - 上线与回滚
+      - 变更记录
+      - 附则
+    key_points:
+      - 变更分级与申请材料
+      - 上线检查与回滚预案
+      - 变更记录与复盘
+
+  - document_id: PROD-001
+    title: 产品需求管理制度
+    department: product
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [PROD-002, PROD-003]
+    seed: false
+    topic: 需求来源、需求评审、优先级与需求变更
+    audience: 产品、研发、测试与业务方
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.product.requirement_review_days
+    planned_sections:
+      - 需求来源
+      - 需求评审
+      - 需求优先级
+      - 需求变更
+      - 附则
+    key_points:
+      - 需求收集与登记
+      - 评审时限与参与角色
+      - 需求变更与版本控制
+
+  - document_id: PROD-002
+    title: 产品设计与评审规范
+    department: product
+    category: manual
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [PROD-001, PROD-003]
+    seed: false
+    topic: 设计原则、设计评审、原型交互与评审记录
+    audience: 产品、设计与研发人员
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.product.release_cycle
+    planned_sections:
+      - 设计原则
+      - 设计评审
+      - 原型与交互
+      - 评审记录
+      - 附则
+    key_points:
+      - 用户价值与可实现性平衡
+      - 设计评审参与角色
+      - 评审结论与记录归档
+
+  - document_id: PROD-003
+    title: 版本发布与灰度管理制度
+    department: product
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [PROD-002, PROD-004]
+    seed: false
+    topic: 发布计划、灰度策略、发布检查与回滚机制
+    audience: 产品、研发、测试与运维
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.product.gray_release_percent
+    planned_sections:
+      - 发布计划
+      - 灰度策略
+      - 发布检查
+      - 回滚机制
+      - 附则
+    key_points:
+      - 发布节奏与版本范围
+      - 灰度比例与观察指标
+      - 发布检查清单与回滚条件
+
+  - document_id: PROD-004
+    title: 用户反馈与缺陷管理制度
+    department: product
+    category: process
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [PROD-003, PROD-001]
+    seed: false
+    topic: 反馈渠道、缺陷分级、处理时限与复盘改进
+    audience: 产品、研发、测试与客服
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.product.defect_response_hours
+    planned_sections:
+      - 反馈渠道
+      - 缺陷分级
+      - 处理时限
+      - 复盘改进
+      - 附则
+    key_points:
+      - 用户反馈收集与去重
+      - 缺陷分级与响应时限
+      - 复盘与改进跟踪
+
+  - document_id: PROD-005
+    title: 产品数据指标与分析规范
+    department: product
+    category: technical
+    version: "1.0"
+    allowed_roles: [employee, manager, admin]
+    related_documents: [PROD-001, PROD-004]
+    seed: false
+    topic: 指标口径、数据采集、分析频率与数据安全
+    audience: 产品、数据与业务分析人员
+    fact_scopes: [policies]
+    fact_refs:
+      - policies.product.metric_review_cycle
+    planned_sections:
+      - 指标口径
+      - 数据采集
+      - 分析频率
+      - 数据安全
+      - 附则
+    key_points:
+      - 核心指标定义与口径
+      - 数据采集与质量校验
+      - 分析复盘与数据权限

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="370" viewBox="0 0 820 370">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410.0" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#222">Formal Test Agentic RAG Failure Reasons</text>
+<text x="410.0" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">n=19 strict non-success tasks; multi-label counts (a task may have multiple reasons)</text>
+<line x1="220" y1="305" x2="780" y2="305" stroke="#333"/>
+<text x="208" y="114" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">答案事实遗漏</text>
+<rect x="220" y="100" width="560.0" height="20" fill="#E45756"/>
+<text x="788.0" y="115" font-family="Arial, sans-serif" font-size="11" fill="#222">16</text>
+<text x="208" y="144" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">引用错误</text>
+<rect x="220" y="130" width="350.0" height="20" fill="#E45756"/>
+<text x="578.0" y="145" font-family="Arial, sans-serif" font-size="11" fill="#222">10</text>
+<text x="208" y="174" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">预算耗尽</text>
+<rect x="220" y="160" width="105.0" height="20" fill="#E45756"/>
+<text x="333.0" y="175" font-family="Arial, sans-serif" font-size="11" fill="#222">3</text>
+<text x="208" y="204" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">知识检索遗漏</text>
+<rect x="220" y="190" width="105.0" height="20" fill="#E45756"/>
+<text x="333.0" y="205" font-family="Arial, sans-serif" font-size="11" fill="#222">3</text>
+<text x="208" y="234" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">答案事实错误</text>
+<rect x="220" y="220" width="35.0" height="20" fill="#E45756"/>
+<text x="263.0" y="235" font-family="Arial, sans-serif" font-size="11" fill="#222">1</text>
+<text x="208" y="264" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">评分不确定</text>
+<rect x="220" y="250" width="35.0" height="20" fill="#E45756"/>
+<text x="263.0" y="265" font-family="Arial, sans-serif" font-size="11" fill="#222">1</text>
+<text x="208" y="294" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">无依据陈述</text>
+<rect x="220" y="280" width="35.0" height="20" fill="#E45756"/>
+<text x="263.0" y="295" font-family="Arial, sans-serif" font-size="11" fill="#222">1</text>
+<text x="410.0" y="354" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">统计来自 test-v1/failure_cases.jsonl 中 agentic_rag 的严格未成功记录。</text>
+</svg>

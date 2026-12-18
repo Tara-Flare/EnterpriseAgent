@@ -1,0 +1,4502 @@
+[
+  {
+    "approval_id": "APR-0001",
+    "expense_id": "EXP-0001",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0002",
+    "expense_id": "EXP-0002",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0003",
+    "expense_id": "EXP-0003",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0004",
+    "expense_id": "EXP-0004",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0005",
+    "expense_id": "EXP-0005",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0006",
+    "expense_id": "EXP-0006",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0007",
+    "expense_id": "EXP-0007",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-30",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0008",
+    "expense_id": "EXP-0008",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0009",
+    "expense_id": "EXP-0009",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0010",
+    "expense_id": "EXP-0010",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0011",
+    "expense_id": "EXP-0011",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0012",
+    "expense_id": "EXP-0012",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0013",
+    "expense_id": "EXP-0013",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0014",
+    "expense_id": "EXP-0014",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0015",
+    "expense_id": "EXP-0015",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0016",
+    "expense_id": "EXP-0016",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0017",
+    "expense_id": "EXP-0017",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-02-25",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0018",
+    "expense_id": "EXP-0018",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0019",
+    "expense_id": "EXP-0019",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0020",
+    "expense_id": "EXP-0020",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0021",
+    "expense_id": "EXP-0021",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0022",
+    "expense_id": "EXP-0022",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0023",
+    "expense_id": "EXP-0023",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0024",
+    "expense_id": "EXP-0024",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0025",
+    "expense_id": "EXP-0025",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0026",
+    "expense_id": "EXP-0026",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0027",
+    "expense_id": "EXP-0027",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0028",
+    "expense_id": "EXP-0028",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0029",
+    "expense_id": "EXP-0029",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0030",
+    "expense_id": "EXP-0030",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0031",
+    "expense_id": "EXP-0031",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-05-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0032",
+    "expense_id": "EXP-0032",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-01-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0033",
+    "expense_id": "EXP-0033",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0034",
+    "expense_id": "EXP-0034",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0035",
+    "expense_id": "EXP-0035",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0036",
+    "expense_id": "EXP-0036",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0037",
+    "expense_id": "EXP-0037",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0038",
+    "expense_id": "EXP-0038",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0039",
+    "expense_id": "EXP-0039",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0040",
+    "expense_id": "EXP-0040",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0041",
+    "expense_id": "EXP-0041",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0042",
+    "expense_id": "EXP-0042",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0043",
+    "expense_id": "EXP-0043",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0044",
+    "expense_id": "EXP-0044",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0045",
+    "expense_id": "EXP-0045",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-04-08",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0046",
+    "expense_id": "EXP-0046",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0047",
+    "expense_id": "EXP-0047",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-08-19",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0048",
+    "expense_id": "EXP-0048",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0049",
+    "expense_id": "EXP-0049",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0050",
+    "expense_id": "EXP-0050",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0051",
+    "expense_id": "EXP-0051",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0052",
+    "expense_id": "EXP-0052",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0053",
+    "expense_id": "EXP-0053",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-05-27",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0054",
+    "expense_id": "EXP-0054",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0055",
+    "expense_id": "EXP-0055",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0056",
+    "expense_id": "EXP-0056",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0057",
+    "expense_id": "EXP-0057",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-08-19",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0058",
+    "expense_id": "EXP-0058",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-28",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0059",
+    "expense_id": "EXP-0059",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-16",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0060",
+    "expense_id": "EXP-0060",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0061",
+    "expense_id": "EXP-0061",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0062",
+    "expense_id": "EXP-0062",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0063",
+    "expense_id": "EXP-0063",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0064",
+    "expense_id": "EXP-0064",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0065",
+    "expense_id": "EXP-0065",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0066",
+    "expense_id": "EXP-0066",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0067",
+    "expense_id": "EXP-0067",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-11-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0068",
+    "expense_id": "EXP-0068",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0069",
+    "expense_id": "EXP-0069",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0070",
+    "expense_id": "EXP-0070",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0071",
+    "expense_id": "EXP-0071",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0072",
+    "expense_id": "EXP-0072",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0073",
+    "expense_id": "EXP-0073",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0074",
+    "expense_id": "EXP-0074",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-03-12",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0075",
+    "expense_id": "EXP-0075",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0076",
+    "expense_id": "EXP-0076",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0077",
+    "expense_id": "EXP-0077",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-27",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0078",
+    "expense_id": "EXP-0078",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-08-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0079",
+    "expense_id": "EXP-0079",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0080",
+    "expense_id": "EXP-0080",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0081",
+    "expense_id": "EXP-0081",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0082",
+    "expense_id": "EXP-0082",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0083",
+    "expense_id": "EXP-0083",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0084",
+    "expense_id": "EXP-0084",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-02-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0085",
+    "expense_id": "EXP-0085",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0086",
+    "expense_id": "EXP-0086",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0087",
+    "expense_id": "EXP-0087",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0088",
+    "expense_id": "EXP-0088",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-31",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0089",
+    "expense_id": "EXP-0089",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-11-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0090",
+    "expense_id": "EXP-0090",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0091",
+    "expense_id": "EXP-0091",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-09-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0092",
+    "expense_id": "EXP-0092",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0093",
+    "expense_id": "EXP-0093",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0094",
+    "expense_id": "EXP-0094",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0095",
+    "expense_id": "EXP-0095",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-10-11",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0096",
+    "expense_id": "EXP-0096",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-11-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0097",
+    "expense_id": "EXP-0097",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0098",
+    "expense_id": "EXP-0098",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0099",
+    "expense_id": "EXP-0099",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0100",
+    "expense_id": "EXP-0100",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0101",
+    "expense_id": "EXP-0101",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-08-15",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0102",
+    "expense_id": "EXP-0102",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0103",
+    "expense_id": "EXP-0103",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0104",
+    "expense_id": "EXP-0104",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0105",
+    "expense_id": "EXP-0105",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0106",
+    "expense_id": "EXP-0106",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0107",
+    "expense_id": "EXP-0107",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0108",
+    "expense_id": "EXP-0108",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0109",
+    "expense_id": "EXP-0109",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0110",
+    "expense_id": "EXP-0110",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-11-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0111",
+    "expense_id": "EXP-0111",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0112",
+    "expense_id": "EXP-0112",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0113",
+    "expense_id": "EXP-0113",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0114",
+    "expense_id": "EXP-0114",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0115",
+    "expense_id": "EXP-0115",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0116",
+    "expense_id": "EXP-0116",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0117",
+    "expense_id": "EXP-0117",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0118",
+    "expense_id": "EXP-0118",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0119",
+    "expense_id": "EXP-0119",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0120",
+    "expense_id": "EXP-0120",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-04-29",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0121",
+    "expense_id": "EXP-0121",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0122",
+    "expense_id": "EXP-0122",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0123",
+    "expense_id": "EXP-0123",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0124",
+    "expense_id": "EXP-0124",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0125",
+    "expense_id": "EXP-0125",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0126",
+    "expense_id": "EXP-0126",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0127",
+    "expense_id": "EXP-0127",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0128",
+    "expense_id": "EXP-0128",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0129",
+    "expense_id": "EXP-0129",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0130",
+    "expense_id": "EXP-0130",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-31",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0131",
+    "expense_id": "EXP-0131",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-16",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0132",
+    "expense_id": "EXP-0132",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0133",
+    "expense_id": "EXP-0133",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0134",
+    "expense_id": "EXP-0134",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-10-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0135",
+    "expense_id": "EXP-0135",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0136",
+    "expense_id": "EXP-0136",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0137",
+    "expense_id": "EXP-0137",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0138",
+    "expense_id": "EXP-0138",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0139",
+    "expense_id": "EXP-0139",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0140",
+    "expense_id": "EXP-0140",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0141",
+    "expense_id": "EXP-0141",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0142",
+    "expense_id": "EXP-0142",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0143",
+    "expense_id": "EXP-0143",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0144",
+    "expense_id": "EXP-0144",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0145",
+    "expense_id": "EXP-0145",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-05-24",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0146",
+    "expense_id": "EXP-0146",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0147",
+    "expense_id": "EXP-0147",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0148",
+    "expense_id": "EXP-0148",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0149",
+    "expense_id": "EXP-0149",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-01-27",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0150",
+    "expense_id": "EXP-0150",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-27",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0151",
+    "expense_id": "EXP-0151",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0152",
+    "expense_id": "EXP-0152",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0153",
+    "expense_id": "EXP-0153",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-04-19",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0154",
+    "expense_id": "EXP-0154",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0155",
+    "expense_id": "EXP-0155",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0156",
+    "expense_id": "EXP-0156",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-28",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0157",
+    "expense_id": "EXP-0157",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0158",
+    "expense_id": "EXP-0158",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-16",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0159",
+    "expense_id": "EXP-0159",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-11-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0160",
+    "expense_id": "EXP-0160",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0161",
+    "expense_id": "EXP-0161",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0162",
+    "expense_id": "EXP-0162",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0163",
+    "expense_id": "EXP-0163",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-04-25",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0164",
+    "expense_id": "EXP-0164",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0165",
+    "expense_id": "EXP-0165",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0166",
+    "expense_id": "EXP-0166",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0167",
+    "expense_id": "EXP-0167",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0168",
+    "expense_id": "EXP-0168",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0169",
+    "expense_id": "EXP-0169",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0170",
+    "expense_id": "EXP-0170",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0171",
+    "expense_id": "EXP-0171",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0172",
+    "expense_id": "EXP-0172",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0173",
+    "expense_id": "EXP-0173",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-08-01",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0174",
+    "expense_id": "EXP-0174",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0175",
+    "expense_id": "EXP-0175",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-05-21",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0176",
+    "expense_id": "EXP-0176",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-02-04",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0177",
+    "expense_id": "EXP-0177",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-28",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0178",
+    "expense_id": "EXP-0178",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0179",
+    "expense_id": "EXP-0179",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0180",
+    "expense_id": "EXP-0180",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0181",
+    "expense_id": "EXP-0181",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0182",
+    "expense_id": "EXP-0182",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0183",
+    "expense_id": "EXP-0183",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0184",
+    "expense_id": "EXP-0184",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-04-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0185",
+    "expense_id": "EXP-0185",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0186",
+    "expense_id": "EXP-0186",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-30",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0187",
+    "expense_id": "EXP-0187",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0188",
+    "expense_id": "EXP-0188",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-27",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0189",
+    "expense_id": "EXP-0189",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0190",
+    "expense_id": "EXP-0190",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-27",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0191",
+    "expense_id": "EXP-0191",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0192",
+    "expense_id": "EXP-0192",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0193",
+    "expense_id": "EXP-0193",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0194",
+    "expense_id": "EXP-0194",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0195",
+    "expense_id": "EXP-0195",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0196",
+    "expense_id": "EXP-0196",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0197",
+    "expense_id": "EXP-0197",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0198",
+    "expense_id": "EXP-0198",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0199",
+    "expense_id": "EXP-0199",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-07-25",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0200",
+    "expense_id": "EXP-0200",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0201",
+    "expense_id": "EXP-0201",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0202",
+    "expense_id": "EXP-0202",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0203",
+    "expense_id": "EXP-0203",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0204",
+    "expense_id": "EXP-0204",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0205",
+    "expense_id": "EXP-0205",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0206",
+    "expense_id": "EXP-0206",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-16",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0207",
+    "expense_id": "EXP-0207",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0208",
+    "expense_id": "EXP-0208",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0209",
+    "expense_id": "EXP-0209",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-05-10",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0210",
+    "expense_id": "EXP-0210",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0211",
+    "expense_id": "EXP-0211",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0212",
+    "expense_id": "EXP-0212",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0213",
+    "expense_id": "EXP-0213",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0214",
+    "expense_id": "EXP-0214",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0215",
+    "expense_id": "EXP-0215",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0216",
+    "expense_id": "EXP-0216",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0217",
+    "expense_id": "EXP-0217",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0218",
+    "expense_id": "EXP-0218",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0219",
+    "expense_id": "EXP-0219",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0220",
+    "expense_id": "EXP-0220",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-28",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0221",
+    "expense_id": "EXP-0221",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0222",
+    "expense_id": "EXP-0222",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-08-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0223",
+    "expense_id": "EXP-0223",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0224",
+    "expense_id": "EXP-0224",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-03-10",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0225",
+    "expense_id": "EXP-0225",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0226",
+    "expense_id": "EXP-0226",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0227",
+    "expense_id": "EXP-0227",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0228",
+    "expense_id": "EXP-0228",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-09-03",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0229",
+    "expense_id": "EXP-0229",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-27",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0230",
+    "expense_id": "EXP-0230",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0231",
+    "expense_id": "EXP-0231",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0232",
+    "expense_id": "EXP-0232",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0233",
+    "expense_id": "EXP-0233",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0234",
+    "expense_id": "EXP-0234",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-11-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0235",
+    "expense_id": "EXP-0235",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0236",
+    "expense_id": "EXP-0236",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0237",
+    "expense_id": "EXP-0237",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0238",
+    "expense_id": "EXP-0238",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0239",
+    "expense_id": "EXP-0239",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0240",
+    "expense_id": "EXP-0240",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0241",
+    "expense_id": "EXP-0241",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0242",
+    "expense_id": "EXP-0242",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0243",
+    "expense_id": "EXP-0243",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0244",
+    "expense_id": "EXP-0244",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-16",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0245",
+    "expense_id": "EXP-0245",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0246",
+    "expense_id": "EXP-0246",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0247",
+    "expense_id": "EXP-0247",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0248",
+    "expense_id": "EXP-0248",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0249",
+    "expense_id": "EXP-0249",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-02-01",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0250",
+    "expense_id": "EXP-0250",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0251",
+    "expense_id": "EXP-0251",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0252",
+    "expense_id": "EXP-0252",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0253",
+    "expense_id": "EXP-0253",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-30",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0254",
+    "expense_id": "EXP-0254",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0255",
+    "expense_id": "EXP-0255",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0256",
+    "expense_id": "EXP-0256",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0257",
+    "expense_id": "EXP-0257",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0258",
+    "expense_id": "EXP-0258",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-03-04",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0259",
+    "expense_id": "EXP-0259",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0260",
+    "expense_id": "EXP-0260",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0261",
+    "expense_id": "EXP-0261",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0262",
+    "expense_id": "EXP-0262",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0263",
+    "expense_id": "EXP-0263",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0264",
+    "expense_id": "EXP-0264",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0265",
+    "expense_id": "EXP-0265",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0266",
+    "expense_id": "EXP-0266",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0267",
+    "expense_id": "EXP-0267",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0268",
+    "expense_id": "EXP-0268",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0269",
+    "expense_id": "EXP-0269",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-08-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0270",
+    "expense_id": "EXP-0270",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0271",
+    "expense_id": "EXP-0271",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0272",
+    "expense_id": "EXP-0272",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0273",
+    "expense_id": "EXP-0273",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0274",
+    "expense_id": "EXP-0274",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0275",
+    "expense_id": "EXP-0275",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0276",
+    "expense_id": "EXP-0276",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0277",
+    "expense_id": "EXP-0277",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0278",
+    "expense_id": "EXP-0278",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0279",
+    "expense_id": "EXP-0279",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-07-04",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0280",
+    "expense_id": "EXP-0280",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0281",
+    "expense_id": "EXP-0281",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0282",
+    "expense_id": "EXP-0282",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0283",
+    "expense_id": "EXP-0283",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-10-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0284",
+    "expense_id": "EXP-0284",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-10-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0285",
+    "expense_id": "EXP-0285",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0286",
+    "expense_id": "EXP-0286",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-06-11",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0287",
+    "expense_id": "EXP-0287",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0288",
+    "expense_id": "EXP-0288",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0289",
+    "expense_id": "EXP-0289",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0290",
+    "expense_id": "EXP-0290",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0291",
+    "expense_id": "EXP-0291",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0292",
+    "expense_id": "EXP-0292",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0293",
+    "expense_id": "EXP-0293",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-05-31",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0294",
+    "expense_id": "EXP-0294",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0295",
+    "expense_id": "EXP-0295",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0296",
+    "expense_id": "EXP-0296",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0297",
+    "expense_id": "EXP-0297",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-16",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0298",
+    "expense_id": "EXP-0298",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0299",
+    "expense_id": "EXP-0299",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-04-21",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0300",
+    "expense_id": "EXP-0300",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0301",
+    "expense_id": "EXP-0301",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0302",
+    "expense_id": "EXP-0302",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0303",
+    "expense_id": "EXP-0303",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0304",
+    "expense_id": "EXP-0304",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0305",
+    "expense_id": "EXP-0305",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0306",
+    "expense_id": "EXP-0306",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0307",
+    "expense_id": "EXP-0307",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-27",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0308",
+    "expense_id": "EXP-0308",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0309",
+    "expense_id": "EXP-0309",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0310",
+    "expense_id": "EXP-0310",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0311",
+    "expense_id": "EXP-0311",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0312",
+    "expense_id": "EXP-0312",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0313",
+    "expense_id": "EXP-0313",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0314",
+    "expense_id": "EXP-0314",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0315",
+    "expense_id": "EXP-0315",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-09-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0316",
+    "expense_id": "EXP-0316",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0317",
+    "expense_id": "EXP-0317",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0318",
+    "expense_id": "EXP-0318",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0319",
+    "expense_id": "EXP-0319",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0320",
+    "expense_id": "EXP-0320",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0321",
+    "expense_id": "EXP-0321",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0322",
+    "expense_id": "EXP-0322",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-03-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0323",
+    "expense_id": "EXP-0323",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0324",
+    "expense_id": "EXP-0324",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0325",
+    "expense_id": "EXP-0325",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0326",
+    "expense_id": "EXP-0326",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-31",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0327",
+    "expense_id": "EXP-0327",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0328",
+    "expense_id": "EXP-0328",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-07-07",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0329",
+    "expense_id": "EXP-0329",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0330",
+    "expense_id": "EXP-0330",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0331",
+    "expense_id": "EXP-0331",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0332",
+    "expense_id": "EXP-0332",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0333",
+    "expense_id": "EXP-0333",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0334",
+    "expense_id": "EXP-0334",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0335",
+    "expense_id": "EXP-0335",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0336",
+    "expense_id": "EXP-0336",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0337",
+    "expense_id": "EXP-0337",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0338",
+    "expense_id": "EXP-0338",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0339",
+    "expense_id": "EXP-0339",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0340",
+    "expense_id": "EXP-0340",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-08-19",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0341",
+    "expense_id": "EXP-0341",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0342",
+    "expense_id": "EXP-0342",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0343",
+    "expense_id": "EXP-0343",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0344",
+    "expense_id": "EXP-0344",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-30",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0345",
+    "expense_id": "EXP-0345",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0346",
+    "expense_id": "EXP-0346",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-08-26",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0347",
+    "expense_id": "EXP-0347",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0348",
+    "expense_id": "EXP-0348",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-01-27",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0349",
+    "expense_id": "EXP-0349",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0350",
+    "expense_id": "EXP-0350",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0351",
+    "expense_id": "EXP-0351",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0352",
+    "expense_id": "EXP-0352",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0353",
+    "expense_id": "EXP-0353",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0354",
+    "expense_id": "EXP-0354",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0355",
+    "expense_id": "EXP-0355",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0356",
+    "expense_id": "EXP-0356",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-09-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0357",
+    "expense_id": "EXP-0357",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0358",
+    "expense_id": "EXP-0358",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0359",
+    "expense_id": "EXP-0359",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0360",
+    "expense_id": "EXP-0360",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0361",
+    "expense_id": "EXP-0361",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-03-23",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0362",
+    "expense_id": "EXP-0362",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0363",
+    "expense_id": "EXP-0363",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-09-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0364",
+    "expense_id": "EXP-0364",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-06-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0365",
+    "expense_id": "EXP-0365",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-09-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0366",
+    "expense_id": "EXP-0366",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0367",
+    "expense_id": "EXP-0367",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0368",
+    "expense_id": "EXP-0368",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-03-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0369",
+    "expense_id": "EXP-0369",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0370",
+    "expense_id": "EXP-0370",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0371",
+    "expense_id": "EXP-0371",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0372",
+    "expense_id": "EXP-0372",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-04-22",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0373",
+    "expense_id": "EXP-0373",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-27",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0374",
+    "expense_id": "EXP-0374",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0375",
+    "expense_id": "EXP-0375",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-04-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0376",
+    "expense_id": "EXP-0376",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-04",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0377",
+    "expense_id": "EXP-0377",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0378",
+    "expense_id": "EXP-0378",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0379",
+    "expense_id": "EXP-0379",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0380",
+    "expense_id": "EXP-0380",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0381",
+    "expense_id": "EXP-0381",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0382",
+    "expense_id": "EXP-0382",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0383",
+    "expense_id": "EXP-0383",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0384",
+    "expense_id": "EXP-0384",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-02-25",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0385",
+    "expense_id": "EXP-0385",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0386",
+    "expense_id": "EXP-0386",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0387",
+    "expense_id": "EXP-0387",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0388",
+    "expense_id": "EXP-0388",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0389",
+    "expense_id": "EXP-0389",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0390",
+    "expense_id": "EXP-0390",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0391",
+    "expense_id": "EXP-0391",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0392",
+    "expense_id": "EXP-0392",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0393",
+    "expense_id": "EXP-0393",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-16",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0394",
+    "expense_id": "EXP-0394",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0395",
+    "expense_id": "EXP-0395",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-11-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0396",
+    "expense_id": "EXP-0396",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0397",
+    "expense_id": "EXP-0397",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-07-31",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0398",
+    "expense_id": "EXP-0398",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-22",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0399",
+    "expense_id": "EXP-0399",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0400",
+    "expense_id": "EXP-0400",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-10-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0401",
+    "expense_id": "EXP-0401",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-01-26",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0402",
+    "expense_id": "EXP-0402",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0403",
+    "expense_id": "EXP-0403",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0404",
+    "expense_id": "EXP-0404",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0405",
+    "expense_id": "EXP-0405",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0406",
+    "expense_id": "EXP-0406",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0407",
+    "expense_id": "EXP-0407",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0408",
+    "expense_id": "EXP-0408",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0409",
+    "expense_id": "EXP-0409",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0410",
+    "expense_id": "EXP-0410",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0411",
+    "expense_id": "EXP-0411",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0412",
+    "expense_id": "EXP-0412",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0413",
+    "expense_id": "EXP-0413",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-11-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0414",
+    "expense_id": "EXP-0414",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-31",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0415",
+    "expense_id": "EXP-0415",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0416",
+    "expense_id": "EXP-0416",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0417",
+    "expense_id": "EXP-0417",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0418",
+    "expense_id": "EXP-0418",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0419",
+    "expense_id": "EXP-0419",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-10-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0420",
+    "expense_id": "EXP-0420",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0421",
+    "expense_id": "EXP-0421",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0422",
+    "expense_id": "EXP-0422",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-18",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0423",
+    "expense_id": "EXP-0423",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0424",
+    "expense_id": "EXP-0424",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0425",
+    "expense_id": "EXP-0425",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0426",
+    "expense_id": "EXP-0426",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0427",
+    "expense_id": "EXP-0427",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0428",
+    "expense_id": "EXP-0428",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-11",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0429",
+    "expense_id": "EXP-0429",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0430",
+    "expense_id": "EXP-0430",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0431",
+    "expense_id": "EXP-0431",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0432",
+    "expense_id": "EXP-0432",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0433",
+    "expense_id": "EXP-0433",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0434",
+    "expense_id": "EXP-0434",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0435",
+    "expense_id": "EXP-0435",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0436",
+    "expense_id": "EXP-0436",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0437",
+    "expense_id": "EXP-0437",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0438",
+    "expense_id": "EXP-0438",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-09",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0439",
+    "expense_id": "EXP-0439",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-12",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0440",
+    "expense_id": "EXP-0440",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-04-21",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0441",
+    "expense_id": "EXP-0441",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-31",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0442",
+    "expense_id": "EXP-0442",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0443",
+    "expense_id": "EXP-0443",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0444",
+    "expense_id": "EXP-0444",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0445",
+    "expense_id": "EXP-0445",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-01-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0446",
+    "expense_id": "EXP-0446",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0447",
+    "expense_id": "EXP-0447",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0448",
+    "expense_id": "EXP-0448",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-07-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0449",
+    "expense_id": "EXP-0449",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0450",
+    "expense_id": "EXP-0450",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0451",
+    "expense_id": "EXP-0451",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0452",
+    "expense_id": "EXP-0452",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0453",
+    "expense_id": "EXP-0453",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-07-05",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0454",
+    "expense_id": "EXP-0454",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0455",
+    "expense_id": "EXP-0455",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "rejected",
+    "decision_date": "2026-02-19",
+    "comment": "凭证不符合报销要求，予以退回"
+  },
+  {
+    "approval_id": "APR-0456",
+    "expense_id": "EXP-0456",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-28",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0457",
+    "expense_id": "EXP-0457",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-07-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0458",
+    "expense_id": "EXP-0458",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0459",
+    "expense_id": "EXP-0459",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0460",
+    "expense_id": "EXP-0460",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-06-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0461",
+    "expense_id": "EXP-0461",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0462",
+    "expense_id": "EXP-0462",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0463",
+    "expense_id": "EXP-0463",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-02",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0464",
+    "expense_id": "EXP-0464",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0465",
+    "expense_id": "EXP-0465",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0466",
+    "expense_id": "EXP-0466",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-07",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0467",
+    "expense_id": "EXP-0467",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-01",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0468",
+    "expense_id": "EXP-0468",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0469",
+    "expense_id": "EXP-0469",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-04-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0470",
+    "expense_id": "EXP-0470",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0471",
+    "expense_id": "EXP-0471",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-25",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0472",
+    "expense_id": "EXP-0472",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0473",
+    "expense_id": "EXP-0473",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0474",
+    "expense_id": "EXP-0474",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0475",
+    "expense_id": "EXP-0475",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-29",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0476",
+    "expense_id": "EXP-0476",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0477",
+    "expense_id": "EXP-0477",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-10",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0478",
+    "expense_id": "EXP-0478",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0479",
+    "expense_id": "EXP-0479",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0480",
+    "expense_id": "EXP-0480",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0481",
+    "expense_id": "EXP-0481",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-09-15",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0482",
+    "expense_id": "EXP-0482",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-13",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0483",
+    "expense_id": "EXP-0483",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-19",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0484",
+    "expense_id": "EXP-0484",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-03",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0485",
+    "expense_id": "EXP-0485",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-01-28",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0486",
+    "expense_id": "EXP-0486",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-08-16",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0487",
+    "expense_id": "EXP-0487",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-08",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0488",
+    "expense_id": "EXP-0488",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "approved",
+    "decision_date": "2026-03-05",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0489",
+    "expense_id": "EXP-0489",
+    "approver_id": "E0010",
+    "approver_role": "admin",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0490",
+    "expense_id": "EXP-0490",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-20",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0491",
+    "expense_id": "EXP-0491",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-09-14",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0492",
+    "expense_id": "EXP-0492",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-24",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0493",
+    "expense_id": "EXP-0493",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0494",
+    "expense_id": "EXP-0494",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-07-23",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0495",
+    "expense_id": "EXP-0495",
+    "approver_id": "E0021",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-03-17",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0496",
+    "expense_id": "EXP-0496",
+    "approver_id": "E0071",
+    "approver_role": "manager",
+    "status": "pending",
+    "decision_date": null,
+    "comment": "待审批"
+  },
+  {
+    "approval_id": "APR-0497",
+    "expense_id": "EXP-0497",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-21",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0498",
+    "expense_id": "EXP-0498",
+    "approver_id": "E0001",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-02-06",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0499",
+    "expense_id": "EXP-0499",
+    "approver_id": "E0011",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-05-30",
+    "comment": "材料齐全，同意报销"
+  },
+  {
+    "approval_id": "APR-0500",
+    "expense_id": "EXP-0500",
+    "approver_id": "E0031",
+    "approver_role": "manager",
+    "status": "approved",
+    "decision_date": "2026-10-05",
+    "comment": "材料齐全，同意报销"
+  }
+]

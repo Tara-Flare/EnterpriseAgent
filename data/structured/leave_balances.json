@@ -1,0 +1,702 @@
+[
+  {
+    "employee_id": "E0001",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0002",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0003",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0004",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 1,
+    "remaining_days": 9
+  },
+  {
+    "employee_id": "E0005",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 5,
+    "remaining_days": 5
+  },
+  {
+    "employee_id": "E0006",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 4,
+    "remaining_days": 6
+  },
+  {
+    "employee_id": "E0007",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0008",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0009",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 1,
+    "remaining_days": 9
+  },
+  {
+    "employee_id": "E0010",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 1,
+    "remaining_days": 9
+  },
+  {
+    "employee_id": "E0011",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0012",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 4,
+    "remaining_days": 6
+  },
+  {
+    "employee_id": "E0013",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0014",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0015",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0016",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 1,
+    "remaining_days": 9
+  },
+  {
+    "employee_id": "E0017",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0018",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0019",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 1,
+    "remaining_days": 9
+  },
+  {
+    "employee_id": "E0020",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0021",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0022",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0023",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 7,
+    "remaining_days": 3
+  },
+  {
+    "employee_id": "E0024",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 7,
+    "remaining_days": 3
+  },
+  {
+    "employee_id": "E0025",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0026",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0027",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0028",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0029",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0030",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0031",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0032",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0033",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0034",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 1,
+    "remaining_days": 9
+  },
+  {
+    "employee_id": "E0035",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0036",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0037",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 6,
+    "remaining_days": 4
+  },
+  {
+    "employee_id": "E0038",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0039",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0040",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0041",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0042",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0043",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0044",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0045",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0046",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0047",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0048",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0049",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0050",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0051",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0052",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 4,
+    "remaining_days": 6
+  },
+  {
+    "employee_id": "E0053",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0054",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0055",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0056",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0057",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0058",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 6,
+    "remaining_days": 4
+  },
+  {
+    "employee_id": "E0059",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0060",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0061",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 6,
+    "remaining_days": 4
+  },
+  {
+    "employee_id": "E0062",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0063",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0064",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0065",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0066",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0067",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0068",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0069",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0070",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0071",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0072",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 6,
+    "remaining_days": 4
+  },
+  {
+    "employee_id": "E0073",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0074",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0075",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0076",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 1,
+    "remaining_days": 9
+  },
+  {
+    "employee_id": "E0077",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 8,
+    "remaining_days": 2
+  },
+  {
+    "employee_id": "E0078",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0079",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0080",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 6,
+    "remaining_days": 4
+  },
+  {
+    "employee_id": "E0081",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0082",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0083",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0084",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0085",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0086",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0087",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 6,
+    "remaining_days": 4
+  },
+  {
+    "employee_id": "E0088",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0089",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0090",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0091",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0092",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0093",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 6,
+    "remaining_days": 4
+  },
+  {
+    "employee_id": "E0094",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 6,
+    "remaining_days": 4
+  },
+  {
+    "employee_id": "E0095",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0096",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 3,
+    "remaining_days": 7
+  },
+  {
+    "employee_id": "E0097",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  },
+  {
+    "employee_id": "E0098",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 2,
+    "remaining_days": 8
+  },
+  {
+    "employee_id": "E0099",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 1,
+    "remaining_days": 9
+  },
+  {
+    "employee_id": "E0100",
+    "year": 2026,
+    "total_days": 10,
+    "used_days": 0,
+    "remaining_days": 10
+  }
+]

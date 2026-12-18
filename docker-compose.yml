@@ -1,0 +1,18 @@
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    restart: unless-stopped
+
+    network_mode: host
+
+    environment:
+      QDRANT__SERVICE__HOST: "127.0.0.1"
+      QDRANT__SERVICE__HTTP_PORT: "6333"
+      QDRANT__SERVICE__API_KEY: "${QDRANT_API_KEY:?QDRANT_API_KEY is required}"
+
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+volumes:
+  qdrant_data:

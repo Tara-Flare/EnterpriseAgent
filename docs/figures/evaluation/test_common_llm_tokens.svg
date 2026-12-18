@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#222">Formal Test Common (Same 37 Tasks): Average LLM Tokens per Task</text>
+<text x="450.0" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">LLM stage *_total tokens divided by 37 tasks; prompt/completion sub-keys not double-counted</text>
+<line x1="80" y1="360.0" x2="870" y2="360.0" stroke="#e5e5e5"/>
+<text x="70" y="364.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">0</text>
+<line x1="80" y1="292.5" x2="870" y2="292.5" stroke="#e5e5e5"/>
+<text x="70" y="296.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">3,800</text>
+<line x1="80" y1="225.0" x2="870" y2="225.0" stroke="#e5e5e5"/>
+<text x="70" y="229.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">7,600</text>
+<line x1="80" y1="157.5" x2="870" y2="157.5" stroke="#e5e5e5"/>
+<text x="70" y="161.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">11,399</text>
+<line x1="80" y1="90.0" x2="870" y2="90.0" stroke="#e5e5e5"/>
+<text x="70" y="94.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#555">15,199</text>
+<line x1="80" y1="360" x2="870" y2="360" stroke="#333"/>
+<text x="178.8" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222">Naive RAG</text>
+<rect x="148.8" y="323.1" width="60.0" height="36.9" fill="#E45756"/>
+<text x="178.8" y="318.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222">2,076</text>
+<text x="376.2" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222">Advanced RAG</text>
+<rect x="346.2" y="323.3" width="60.0" height="36.7" fill="#E45756"/>
+<text x="376.2" y="318.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222">2,065</text>
+<text x="573.8" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222">Single Agent</text>
+<rect x="543.8" y="301.0" width="60.0" height="59.0" fill="#E45756"/>
+<text x="573.8" y="296.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222">3,320</text>
+<text x="771.2" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222">Agentic RAG</text>
+<rect x="741.2" y="131.2" width="60.0" height="228.8" fill="#E45756"/>
+<text x="771.2" y="126.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222">12,881</text>
+<text x="450.0" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">LLM 阶段键仅累计 *_total；Embedding与Rerank Token 分开统计。</text>
+</svg>

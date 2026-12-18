@@ -1,0 +1,112 @@
+{
+  "evaluation_version": "phase_4.1.3-gold-v1",
+  "frozen_at": "2026-12-16T15:45:49+00:00",
+  "final_candidate": {
+    "path": "data/evaluation/evaluation_candidates_final.json",
+    "sha256": "6e07f2c92dbb4590307b5b3c9db67a31e390256781f0031e59fe19783cef453c"
+  },
+  "core_git_commit": "6081542dcbf4aa5286a460a08782ce3fb88aa5ff",
+  "counts": {
+    "samples": 100,
+    "dev": 30,
+    "test": 70,
+    "approved": 100
+  },
+  "question_type_counts": {
+    "cross_document": 20,
+    "multi_hop": 20,
+    "multi_turn": 10,
+    "permission": 5,
+    "single_document": 25,
+    "tool_call": 15,
+    "unanswerable": 5
+  },
+  "development_exposure": {
+    "EV-0016": [
+      "phase3_manual:E0002_leave_balance"
+    ],
+    "EV-0018": [
+      "原V2 E0002年假余额已开发暴露；V3替换为病假记录查询，保留Dev以避免共享记录跨集"
+    ],
+    "EV-0020": [
+      "phase3_manual:2025年年假缺失及年度继承模板"
+    ],
+    "EV-0030": [
+      "phase3_manual:普通员工查询年度预算"
+    ],
+    "EV-0040": [
+      "phase3_manual:城市切换模板（V3更换职级和城市）"
+    ],
+    "EV-0050": [
+      "phase3_manual:免费晚餐"
+    ],
+    "EV-0070": [
+      "phase3_manual:报销列表第一条指代模板（不同记录）"
+    ],
+    "EV-0098": [
+      "phase3_manual:住房福利相近主题（非完全相同问题）"
+    ]
+  },
+  "development_exposure_count": 8,
+  "template_reuse_class_count": 4,
+  "known_limitations": [
+    "共享知识库文档仅作为语料重叠，不属于直接答案泄漏。",
+    "开发暴露样本保留且必须全部位于 Dev。",
+    "多轮样本正式评估只输入 user 消息，assistant 文本用于审核参考。",
+    "Test 结果不得用于任何针对性系统调整；调整后必须重新冻结。"
+  ],
+  "freeze_policy": "正式评估期间禁止根据 Test 结果调整 RAG、Agent、Prompt、工具、索引或评估题；任何修改需重新版本化并重新冻结。",
+  "documentation_hashes": {
+    "data/documents/admin/ADM-001_v1.0.md": "a2d828914b495295f2719181369efeea843122524e989625097a5ebd9c624e9a",
+    "data/documents/admin/ADM-002_v1.0.md": "85a7ddc4ee53f24e6b655875a40cc66a2d02a8648e6005887a530f642ea08298",
+    "data/documents/admin/ADM-003_v1.0.md": "f2a31847727b8a6c33e2d938b5439266ee8eaa884f176461c41f8a0acf48a975",
+    "data/documents/admin/ADM-004_v1.0.md": "aa109efb7e23598b5a887d33e25b0ad9b7c383df9d269fdb250b054fc5836528",
+    "data/documents/admin/ADM-005_v1.0.md": "eda8f9055a49ee625ec7bda9cdfd2eff736c42ea0fa049a2f124039b499da05e",
+    "data/documents/finance/FIN-001_v2.0.md": "b8b98a5579dcbf376ea4ac35b8c72c6000e69be7dce1274ba2cd8c0d16e22c57",
+    "data/documents/finance/FIN-002_v1.0.md": "71422446cbfd7d6a654894b7f194b1b0c268789bce160456c8665dd38ba3eef8",
+    "data/documents/finance/FIN-003_v1.0.md": "1dd3e9d782a99d1e7f6f177b16b98e605cdfc409a25e6ec8e7919d5386de32fd",
+    "data/documents/finance/FIN-004_v1.0.md": "ec0619fe43055c39fa3661024e785dbddacdec10441df63fd3d241ef93bf6508",
+    "data/documents/finance/FIN-005_v1.0.md": "69527bacbd7659aebd10e63237e2a81146ee91a69dc3a17f54debcedeb736312",
+    "data/documents/hr/HR-001_v1.0.md": "bf78b3371efb57fdfa07de111968fe51d34ea6dbe85ac66c9cb105a08a422337",
+    "data/documents/hr/HR-002_v1.0.md": "3badebc60445f8c0d5a81742b21cf70bc799a524c4f672fee6c29279ea523443",
+    "data/documents/hr/HR-003_v1.0.md": "f4c244e96a8c41d01f79470aeb36ebbafa017e581892c1bf75b82928b1f6cc22",
+    "data/documents/hr/HR-004_v1.0.md": "66effb608abfe1ee05a78abf9840f06f2f4fe7a787a925aed5167596425e32fb",
+    "data/documents/hr/HR-005_v1.0.md": "0f37232bbf8f852ca1ec22b2b816a10701a3fde05e0af2a2ec280727c67aa032",
+    "data/documents/it/IT-001_v1.0.md": "e731086f7b3078631f96dc93304b04ba53b48cc530a41d815e7072dd89da26ed",
+    "data/documents/it/IT-002_v1.0.md": "4fc9692d02d06a8522cb704d250111de50e7393a5cf40fc169e1280d5d6bf568",
+    "data/documents/it/IT-003_v1.0.md": "ee96277b371395a4dabfd7f2da141b20427b45bf9d19674b2d7646d50513b189",
+    "data/documents/it/IT-004_v1.0.md": "0bad4bc30ec49a2d91c4c47809af2e9aa1be8d7b58781e824b557c146afb2e09",
+    "data/documents/it/IT-005_v1.0.md": "8449783583c09afcee3ca48c7d5cf5901b0992e1c6a10af9899bdccf58ad2d0d",
+    "data/documents/product/PROD-001_v1.0.md": "8f1fa952bead7e153bb138b63147a53ea68d14a8fba793c8b4228db67dbcc919",
+    "data/documents/product/PROD-002_v1.0.md": "3bff4e2c8ace874fae70706405798a4f91c4e484973bfc935d3c985ec22e428d",
+    "data/documents/product/PROD-003_v1.0.md": "08cee57aab61450e935a66f29b1cbb803631c2d670cab0c3bfe3a8ef65bfef74",
+    "data/documents/product/PROD-004_v1.0.md": "3a93f23ba3777b170ae14d0823cd1dcc8c1bf5a34e36312576bd9036c8b5eb27",
+    "data/documents/product/PROD-005_v1.0.md": "a630699b228d6680c5426fbf616592c575d2098826fba0f2f39f411ffa88739b"
+  },
+  "structured_data_hashes": {
+    "data/structured/approvals.json": "aa86574b22098c0e5bee3b56f0ee744b8b7d87d7036e083094835bc87f253b5d",
+    "data/structured/employees.json": "6c4e998b94689f78656b11c550a21b318c5e4c8996e078949fb4f6b1389bb221",
+    "data/structured/expense_claims.json": "009d5af359ef43bb69a11e6aa9247ba31bd4490b1103d5623b401e6b2c3a7a39",
+    "data/structured/leave_balances.json": "70596036249a09286d6c60ebff9082ea7202174286cd1a3378ce64bf299b4238",
+    "data/structured/leave_records.json": "9e95f69748d3f6f43b2a3453b9c67d83928b66ee331dbf0c4d7e6334ce52368b",
+    "data/structured/manifest.json": "546a8348420c238f3538251972ee83578e7e0a85812c6fb311ae9882054804a3"
+  },
+  "gold_files": {
+    "gold_dataset": {
+      "path": "data/evaluation/gold_dataset.json",
+      "sha256": "e23d8a5103dbc8cd6a3e5b8eb688718947e8f9a8119f42a34eceecb1c45b3faf"
+    },
+    "gold_dev": {
+      "path": "data/evaluation/gold_dev.json",
+      "sha256": "1ef71ed4f8fee8114fb22a0dec8b4cb8a29bbd9a35e596a0971ba5ecee10f6cc"
+    },
+    "gold_test": {
+      "path": "data/evaluation/gold_test.json",
+      "sha256": "a1b663cb41c8958b228c3398c804fd0994a6f644d0d5ae2843abc96763eac4e0"
+    },
+    "gold_approval_log": {
+      "path": "data/evaluation/review/gold_approval_log.jsonl",
+      "sha256": "56ca8e6f44a6d60fd52f9a74d0d4c911520ce1d1c54341dcc48cf2dd8cfad4f3"
+    }
+  }
+}

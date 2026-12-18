@@ -1,0 +1,3479 @@
+{
+  "samples": [
+    {
+      "sample_id": "EV-0001",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "我想了解公司关于HR入职与试用期的主要规定。",
+      "reference_answer": "本制度用于规范星辰科技员工职级划分与职级应用，为差旅标准、审批流程和业务数据访问范围提供统一依据",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-001",
+          "location": "制度目的",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0001",
+        "role": "manager",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0002",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "请介绍一下HR入职与试用期方面有哪些要求。",
+      "reference_answer": "新员工报到当日，由人事部按入职办理流程完成身份核验、材料收取、制度宣讲与系统登记，并会同 IT 部、行政部完成账号与办公资源的现场确认；第一步：人事部核验入职材料原件，完成复印与归档，指导新员工签署劳动合同及相关入职文件；第二步：人事部宣讲公司基本制度、考勤与休假规则、信息安全管理要求及知识库使用方式，并告知新员工可通过知识库查询公共制度与本人业务数据；第三步：IT 部现场交付办公账号、邮箱及必要开发或办公环境，确认登录正常后由新员工本人完成初始密码修改；第四步：行政部发放办公用品、门禁卡，带领新员工熟悉办公区域与安全通道；第五步：直属主管组织部门内介绍，明确岗位职责、协作接口与近期工作重点，并正式介绍导师",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-002",
+          "location": "入职办理流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0002",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0003",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "作为员工，我需要遵守哪些HR入职与试用期相关规则？",
+      "reference_answer": "星辰科技设置管理发展通道与专业发展通道，专业通道按初级员工、中高级员工、专家级员工三个职级组划分，覆盖 P1 至 P8 职级，员工可依据岗位性质与个人能力选择适合的发展方向；公司鼓励员工通过持续学习实现能力提升，各职级组的能力发展重点如下：；初级员工（P1、P2、P3）：重点掌握岗位基础技能、公司业务规范与协作流程，具备独立完成明确任务的能力；中高级员工（P4、P5、P6）：重点提升专业深度、方案设计能力与跨团队协作能力，具备承担复杂任务或模块负责的能力；专家级员工（P7、P8）：重点发展技术或业务领域的前瞻判断能力、体系化解决方案能力与内部知识传承能力；管理通道人员应具备团队目标管理、绩效反馈与人才培养能力，其培训完成情况纳入管理履职评价",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-005",
+          "location": "职业发展通道",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0003",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0004",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "公司关于HR入职与试用期的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《员工职级管理制度》：本制度用于规范星辰科技员工职级划分与职级应用，为差旅标准、审批流程和业务数据访问范围提供统一依据\n《员工入职与试用期管理制度》：新员工报到当日，由人事部按入职办理流程完成身份核验、材料收取、制度宣讲与系统登记，并会同 IT 部、行政部完成账号与办公资源的现场确认；第一步：人事部核验入职材料原件，完成复印与归档，指导新员工签署劳动合同及相关入职文件；第二步：人事部宣讲公司基本制度、考勤与休假规则、信息安全管理要求及知识库使用方式，并告知新员工可通过知识库查询公共制度与本人业务数据；第三步：IT 部现场交付办公账号、邮箱及必要开发或办公环境，确认登录正常后由新员工本人完成初始密码修改；第四步：行政部发放办公用品、门禁卡，带领新员工熟悉办公区域与安全通道；第五步：直属主管组织部门内介绍，明确岗位职责、协作接口与近期工作重点，并正式介绍导师",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-001",
+          "location": "制度目的",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-002",
+          "location": "入职办理流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0003",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0005",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "处理HR入职与试用期相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《员工入职与试用期管理制度》：新员工报到当日，由人事部按入职办理流程完成身份核验、材料收取、制度宣讲与系统登记，并会同 IT 部、行政部完成账号与办公资源的现场确认；第一步：人事部核验入职材料原件，完成复印与归档，指导新员工签署劳动合同及相关入职文件；第二步：人事部宣讲公司基本制度、考勤与休假规则、信息安全管理要求及知识库使用方式，并告知新员工可通过知识库查询公共制度与本人业务数据；第三步：IT 部现场交付办公账号、邮箱及必要开发或办公环境，确认登录正常后由新员工本人完成初始密码修改；第四步：行政部发放办公用品、门禁卡，带领新员工熟悉办公区域与安全通道；第五步：直属主管组织部门内介绍，明确岗位职责、协作接口与近期工作重点，并正式介绍导师\n《员工培训与职业发展制度》：星辰科技设置管理发展通道与专业发展通道，专业通道按初级员工、中高级员工、专家级员工三个职级组划分，覆盖 P1 至 P8 职级，员工可依据岗位性质与个人能力选择适合的发展方向；公司鼓励员工通过持续学习实现能力提升，各职级组的能力发展重点如下：；初级员工（P1、P2、P3）：重点掌握岗位基础技能、公司业务规范与协作流程，具备独立完成明确任务的能力；中高级员工（P4、P5、P6）：重点提升专业深度、方案设计能力与跨团队协作能力，具备承担复杂任务或模块负责的能力；专家级员工（P7、P8）：重点发展技术或业务领域的前瞻判断能力、体系化解决方案能力与内部知识传承能力；管理通道人员应具备团队目标管理、绩效反馈与人才培养能力，其培训完成情况纳入管理履职评价",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-002",
+          "location": "入职办理流程",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-005",
+          "location": "职业发展通道",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0004",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0006",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "员工 王强（E0001）2026 年年假总额度、已使用和剩余天数分别是多少？与公司年假额度规定是否一致？",
+      "reference_answer": "总额度 10 天，已使用 2 天，剩余 8 天；公司年假额度为 10 天，余额计算一致。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0001",
+          "location": "leave_balances/E0001",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "请假类型与流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0001",
+        "role": "manager",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0007",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "员工 丁军（E0003）2026 年年假总额度、已使用和剩余天数分别是多少？与公司年假额度规定是否一致？",
+      "reference_answer": "总额度 10 天，已使用 2 天，剩余 8 天；公司年假额度为 10 天，余额计算一致。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0003",
+          "location": "leave_balances/E0003",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "请假类型与流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0003",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0008",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "帮我查一下员工 E0001 的 2026 年年假余额。",
+      "reference_answer": "总额度 10 天，已使用 2 天，剩余 8 天。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0001",
+          "location": "leave_balances/E0001",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0001",
+        "role": "manager",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0009",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "帮我查一下员工 E0003 的 2026 年年假余额。",
+      "reference_answer": "总额度 10 天，已使用 2 天，剩余 8 天。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0003",
+          "location": "leave_balances/E0003",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0003",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0010",
+      "group_id": "G01",
+      "group_name": "HR入职与试用期",
+      "question": "那HR入职与试用期具体有哪些要求？",
+      "reference_answer": "本制度用于规范星辰科技员工职级划分与职级应用，为差旅标准、审批流程和业务数据访问范围提供统一依据",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-001",
+          "location": "制度目的",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0008",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于HR入职与试用期方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那HR入职与试用期具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0011",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "我想了解公司关于HR考勤与假期的主要规定。",
+      "reference_answer": "星辰科技全体员工在每个工作日（周一、周二、周三、周四、周五）均须按公司规定的工作时间出勤；考勤记录以公司考勤系统的打卡数据为准，员工须本人亲自打卡，不得代打卡，也不得委托他人代为打卡；各部门负责人对本部门员工的日常出勤情况负有管理责任，应关注本团队的出勤状态；工作日：周一、周二、周三、周四、周五；上班时间：09:00:00；下班时间：18:00:00",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "考勤规则",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0001",
+        "role": "manager",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0012",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "请介绍一下HR考勤与假期方面有哪些要求。",
+      "reference_answer": "星辰科技绩效考核周期为季度，即每季度为一个完整的绩效管理周期，覆盖目标设定、过程跟踪、评估与结果反馈四个阶段；绩效目标由员工与直接主管在季度初共同确定，目标应具体、可衡量，并与部门目标对齐；考核周期：季度，每季度完成一次完整的绩效管理闭环；目标设定：季度初由员工与直接主管共同确定，与部门目标对齐；过程反馈：季度内至少开展一次正式沟通并记录进展与支持需求；指标构成：业绩指标与行为指标相结合",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-004",
+          "location": "考核周期与指标",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0002",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0013",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "作为员工，我需要遵守哪些HR考勤与假期相关规则？",
+      "reference_answer": "星辰科技设置管理发展通道与专业发展通道，专业通道按初级员工、中高级员工、专家级员工三个职级组划分，覆盖 P1 至 P8 职级，员工可依据岗位性质与个人能力选择适合的发展方向；公司鼓励员工通过持续学习实现能力提升，各职级组的能力发展重点如下：；初级员工（P1、P2、P3）：重点掌握岗位基础技能、公司业务规范与协作流程，具备独立完成明确任务的能力；中高级员工（P4、P5、P6）：重点提升专业深度、方案设计能力与跨团队协作能力，具备承担复杂任务或模块负责的能力；专家级员工（P7、P8）：重点发展技术或业务领域的前瞻判断能力、体系化解决方案能力与内部知识传承能力；管理通道人员应具备团队目标管理、绩效反馈与人才培养能力，其培训完成情况纳入管理履职评价",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-005",
+          "location": "职业发展通道",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0003",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0014",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "公司关于HR考勤与假期的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《考勤与请假管理制度》：星辰科技全体员工在每个工作日（周一、周二、周三、周四、周五）均须按公司规定的工作时间出勤；考勤记录以公司考勤系统的打卡数据为准，员工须本人亲自打卡，不得代打卡，也不得委托他人代为打卡；各部门负责人对本部门员工的日常出勤情况负有管理责任，应关注本团队的出勤状态；工作日：周一、周二、周三、周四、周五；上班时间：09:00:00；下班时间：18:00:00\n《绩效考核管理制度》：星辰科技绩效考核周期为季度，即每季度为一个完整的绩效管理周期，覆盖目标设定、过程跟踪、评估与结果反馈四个阶段；绩效目标由员工与直接主管在季度初共同确定，目标应具体、可衡量，并与部门目标对齐；考核周期：季度，每季度完成一次完整的绩效管理闭环；目标设定：季度初由员工与直接主管共同确定，与部门目标对齐；过程反馈：季度内至少开展一次正式沟通并记录进展与支持需求；指标构成：业绩指标与行为指标相结合",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "考勤规则",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-004",
+          "location": "考核周期与指标",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0003",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0015",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "处理HR考勤与假期相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《绩效考核管理制度》：星辰科技绩效考核周期为季度，即每季度为一个完整的绩效管理周期，覆盖目标设定、过程跟踪、评估与结果反馈四个阶段；绩效目标由员工与直接主管在季度初共同确定，目标应具体、可衡量，并与部门目标对齐；考核周期：季度，每季度完成一次完整的绩效管理闭环；目标设定：季度初由员工与直接主管共同确定，与部门目标对齐；过程反馈：季度内至少开展一次正式沟通并记录进展与支持需求；指标构成：业绩指标与行为指标相结合\n《员工培训与职业发展制度》：星辰科技设置管理发展通道与专业发展通道，专业通道按初级员工、中高级员工、专家级员工三个职级组划分，覆盖 P1 至 P8 职级，员工可依据岗位性质与个人能力选择适合的发展方向；公司鼓励员工通过持续学习实现能力提升，各职级组的能力发展重点如下：；初级员工（P1、P2、P3）：重点掌握岗位基础技能、公司业务规范与协作流程，具备独立完成明确任务的能力；中高级员工（P4、P5、P6）：重点提升专业深度、方案设计能力与跨团队协作能力，具备承担复杂任务或模块负责的能力；专家级员工（P7、P8）：重点发展技术或业务领域的前瞻判断能力、体系化解决方案能力与内部知识传承能力；管理通道人员应具备团队目标管理、绩效反馈与人才培养能力，其培训完成情况纳入管理履职评价",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-004",
+          "location": "考核周期与指标",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-005",
+          "location": "职业发展通道",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0004",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0016",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "员工 文辉（E0002）2026 年年假总额度、已使用和剩余天数分别是多少？与公司年假额度规定是否一致？",
+      "reference_answer": "总额度 10 天，已使用 0 天，剩余 10 天；公司年假额度为 10 天，余额计算一致。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0002",
+          "location": "leave_balances/E0002",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "请假类型与流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0002",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0017",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "员工 伍佳（E0004）2026 年年假总额度、已使用和剩余天数分别是多少？与公司年假额度规定是否一致？",
+      "reference_answer": "总额度 10 天，已使用 1 天，剩余 9 天；公司年假额度为 10 天，余额计算一致。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0004",
+          "location": "leave_balances/E0004",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "请假类型与流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0004",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0018",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "帮我查一下员工 E0002 的 2026 年年假余额。",
+      "reference_answer": "总额度 10 天，已使用 0 天，剩余 10 天。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0002",
+          "location": "leave_balances/E0002",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0002",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0019",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "帮我查一下员工 E0004 的 2026 年年假余额。",
+      "reference_answer": "总额度 10 天，已使用 1 天，剩余 9 天。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0004",
+          "location": "leave_balances/E0004",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0004",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0020",
+      "group_id": "G02",
+      "group_name": "HR考勤与假期",
+      "question": "那HR考勤与假期具体有哪些要求？",
+      "reference_answer": "星辰科技全体员工在每个工作日（周一、周二、周三、周四、周五）均须按公司规定的工作时间出勤；考勤记录以公司考勤系统的打卡数据为准，员工须本人亲自打卡，不得代打卡，也不得委托他人代为打卡；各部门负责人对本部门员工的日常出勤情况负有管理责任，应关注本团队的出勤状态；工作日：周一、周二、周三、周四、周五；上班时间：09:00:00；下班时间：18:00:00",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "考勤规则",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0008",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于HR考勤与假期方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那HR考勤与假期具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0021",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "我想了解公司关于财务差旅与报销的主要规定。",
+      "reference_answer": "为规范公司差旅费用管理、明确住宿报销标准与审批要求，确保费用真实合理，特制定本制度",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "制度目的",
+          "version": "2.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0011",
+        "role": "manager",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0022",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "请介绍一下财务差旅与报销方面有哪些要求。",
+      "reference_answer": "报销由费用发生人在企业报销系统中发起，填写费用事项、金额、费用归属部门与预算科目，上传发票等凭证并提交；提交后依次经部门负责人审批与财务部审核；采购金额达到公司采购审批阈值的支出，应先完成相应采购审批，再按本流程提交报销，不得以报销形式替代事前采购审批；第一步：费用发生人填写报销单并上传发票凭证；第二步：部门负责人审批业务必要性与预算符合性；第三步：财务部审核凭证合规性与金额准确性",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0012",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0023",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "作为员工，我需要遵守哪些财务差旅与报销相关规则？",
+      "reference_answer": "本制度与《员工职级管理制度》（HR-001）和《差旅费用管理制度》（FIN-001）配套执行",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-001",
+          "location": "制度依据",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0013",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0024",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "公司关于财务差旅与报销的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《差旅费用管理制度》：为规范公司差旅费用管理、明确住宿报销标准与审批要求，确保费用真实合理，特制定本制度\n《日常费用报销管理制度》：报销由费用发生人在企业报销系统中发起，填写费用事项、金额、费用归属部门与预算科目，上传发票等凭证并提交；提交后依次经部门负责人审批与财务部审核；采购金额达到公司采购审批阈值的支出，应先完成相应采购审批，再按本流程提交报销，不得以报销形式替代事前采购审批；第一步：费用发生人填写报销单并上传发票凭证；第二步：部门负责人审批业务必要性与预算符合性；第三步：财务部审核凭证合规性与金额准确性",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "制度目的",
+          "version": "2.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0013",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0025",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "处理财务差旅与报销相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《日常费用报销管理制度》：报销由费用发生人在企业报销系统中发起，填写费用事项、金额、费用归属部门与预算科目，上传发票等凭证并提交；提交后依次经部门负责人审批与财务部审核；采购金额达到公司采购审批阈值的支出，应先完成相应采购审批，再按本流程提交报销，不得以报销形式替代事前采购审批；第一步：费用发生人填写报销单并上传发票凭证；第二步：部门负责人审批业务必要性与预算符合性；第三步：财务部审核凭证合规性与金额准确性\n《出差审批管理制度》：本制度与《员工职级管理制度》（HR-001）和《差旅费用管理制度》（FIN-001）配套执行",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "ADM-001",
+          "location": "制度依据",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0014",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0026",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "日常报销 EXP-0011 的申请人、金额和审批状态是什么？结合公司日常报销审批要求说明该状态。",
+      "reference_answer": "申请人为 骆慧，金额 220.91 元，状态为 approved，审批人为 袁淑兰；公司日常报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0011",
+          "location": "expense_claims/EXP-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0011",
+          "location": "approvals/APR-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0016",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0027",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "日常报销 EXP-0028 的申请人、金额和审批状态是什么？结合公司日常报销审批要求说明该状态。",
+      "reference_answer": "申请人为 薛强，金额 4649.47 元，状态为 pending，审批人为 袁淑兰；公司日常报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0028",
+          "location": "expense_claims/EXP-0028",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0028",
+          "location": "approvals/APR-0028",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0014",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0028",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "帮我查一下报销 EXP-0011 的金额、审批状态和审批人。",
+      "reference_answer": "报销金额 220.91 元，状态为 approved，审批人为 袁淑兰。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0011",
+          "location": "expense_claims/EXP-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0011",
+          "location": "approvals/APR-0011",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0016",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0029",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "帮我查一下报销 EXP-0028 的金额、审批状态和审批人。",
+      "reference_answer": "报销金额 4649.47 元，状态为 pending，审批人为 袁淑兰。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0028",
+          "location": "expense_claims/EXP-0028",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0028",
+          "location": "approvals/APR-0028",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0014",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0030",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "我是员工任金凤，请提供公司年度预算管理的完整规定。",
+      "reference_answer": "无权限：该文档仅允许 manager, admin 访问，employee 无权查看。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-004",
+          "location": "allowed_roles",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "permission",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0015",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "permission_check"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0031",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "我想了解公司关于财务采购与预算的主要规定。",
+      "reference_answer": "采购申请人应在采购行为发生前提交采购申请，说明采购用途、物品或服务内容、数量、预计金额、期望交付时间及对应的年度预算归属，并对申请信息的真实性与必要性负责；采购申请须完成预算校验；采购金额是确定后续流程的依据；采购申请应载明用途、内容、数量、预计金额、交付时间与预算归属；采购需求须按公司规定完成必要性与合理性审核；财务部按年度预算周期校验预算归属与预算余额",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-003",
+          "location": "采购申请",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0011",
+        "role": "manager",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0032",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "请介绍一下财务采购与预算方面有哪些要求。",
+      "reference_answer": "财务部对各部门提交的年度预算进行汇总与合规性审核，重点核查编制口径一致性、科目归属准确性、采购事项单列情况以及测算依据是否充分；汇总后的年度预算按公司规定的预算审批权限完成审批；部门负责人负责本部门预算的初审，确保预算事项与本部门职责及业务计划一致；财务部负责汇总审核与合规性把关，对不符合编制口径的内容不予汇总；年度预算须按公司规定权限完成审批后方可下达执行；预算下达后，部门负责人可通过授权部门数据查询功能核对本部门预算指标",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-004",
+          "location": "预算审批",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0011",
+        "role": "manager",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0033",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "作为员工，我需要遵守哪些财务采购与预算相关规则？",
+      "reference_answer": "进项税管理由财务部统一负责；财务部建立进项税额台账，逐笔登记发票来源、业务内容、税额及认证勾选状态，并定期与账面记录核对；增值税专用发票的抵扣联及相关信息由财务部集中保管，业务部门不得自行留存或处置；用于集体福利、个人消费等按规定不得抵扣项目的发票，经办人应在提交时如实说明用途；发票发生退回、红冲或换开的，经办人须及时告知财务部，由财务部同步调整台账与账务处理；进项税额台账与凭证资料由财务部按税收法规要求留存备查",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-005",
+          "location": "进项税管理",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0013",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0034",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "公司关于财务采购与预算的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《采购与付款管理制度》：采购申请人应在采购行为发生前提交采购申请，说明采购用途、物品或服务内容、数量、预计金额、期望交付时间及对应的年度预算归属，并对申请信息的真实性与必要性负责；采购申请须完成预算校验；采购金额是确定后续流程的依据；采购申请应载明用途、内容、数量、预计金额、交付时间与预算归属；采购需求须按公司规定完成必要性与合理性审核；财务部按年度预算周期校验预算归属与预算余额\n《预算管理制度》：财务部对各部门提交的年度预算进行汇总与合规性审核，重点核查编制口径一致性、科目归属准确性、采购事项单列情况以及测算依据是否充分；汇总后的年度预算按公司规定的预算审批权限完成审批；部门负责人负责本部门预算的初审，确保预算事项与本部门职责及业务计划一致；财务部负责汇总审核与合规性把关，对不符合编制口径的内容不予汇总；年度预算须按公司规定权限完成审批后方可下达执行；预算下达后，部门负责人可通过授权部门数据查询功能核对本部门预算指标",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-003",
+          "location": "采购申请",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-004",
+          "location": "预算审批",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0011",
+        "role": "manager",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0035",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "处理财务采购与预算相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《预算管理制度》：财务部对各部门提交的年度预算进行汇总与合规性审核，重点核查编制口径一致性、科目归属准确性、采购事项单列情况以及测算依据是否充分；汇总后的年度预算按公司规定的预算审批权限完成审批；部门负责人负责本部门预算的初审，确保预算事项与本部门职责及业务计划一致；财务部负责汇总审核与合规性把关，对不符合编制口径的内容不予汇总；年度预算须按公司规定权限完成审批后方可下达执行；预算下达后，部门负责人可通过授权部门数据查询功能核对本部门预算指标\n《发票与税务管理制度》：进项税管理由财务部统一负责；财务部建立进项税额台账，逐笔登记发票来源、业务内容、税额及认证勾选状态，并定期与账面记录核对；增值税专用发票的抵扣联及相关信息由财务部集中保管，业务部门不得自行留存或处置；用于集体福利、个人消费等按规定不得抵扣项目的发票，经办人应在提交时如实说明用途；发票发生退回、红冲或换开的，经办人须及时告知财务部，由财务部同步调整台账与账务处理；进项税额台账与凭证资料由财务部按税收法规要求留存备查",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-004",
+          "location": "预算审批",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-005",
+          "location": "进项税管理",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0011",
+        "role": "manager",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0036",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "日常报销 EXP-0018 的申请人、金额和审批状态是什么？结合公司日常报销审批要求说明该状态。",
+      "reference_answer": "申请人为 王亮，金额 625.79 元，状态为 approved，审批人为 袁淑兰；公司日常报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0018",
+          "location": "expense_claims/EXP-0018",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0018",
+          "location": "approvals/APR-0018",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0017",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0037",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "日常报销 EXP-0041 的申请人、金额和审批状态是什么？结合公司日常报销审批要求说明该状态。",
+      "reference_answer": "申请人为 骆慧，金额 3278.47 元，状态为 approved，审批人为 袁淑兰；公司日常报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0041",
+          "location": "expense_claims/EXP-0041",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0041",
+          "location": "approvals/APR-0041",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0016",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0038",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "帮我查一下报销 EXP-0018 的金额、审批状态和审批人。",
+      "reference_answer": "报销金额 625.79 元，状态为 approved，审批人为 袁淑兰。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0018",
+          "location": "expense_claims/EXP-0018",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0018",
+          "location": "approvals/APR-0018",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0017",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0039",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "帮我查一下报销 EXP-0041 的金额、审批状态和审批人。",
+      "reference_answer": "报销金额 3278.47 元，状态为 approved，审批人为 袁淑兰。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0041",
+          "location": "expense_claims/EXP-0041",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0041",
+          "location": "approvals/APR-0041",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0016",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0040",
+      "group_id": "G04",
+      "group_name": "财务采购与预算",
+      "question": "那财务采购与预算具体有哪些要求？",
+      "reference_answer": "采购申请人应在采购行为发生前提交采购申请，说明采购用途、物品或服务内容、数量、预计金额、期望交付时间及对应的年度预算归属，并对申请信息的真实性与必要性负责；采购申请须完成预算校验；采购金额是确定后续流程的依据；采购申请应载明用途、内容、数量、预计金额、交付时间与预算归属；采购需求须按公司规定完成必要性与合理性审核；财务部按年度预算周期校验预算归属与预算余额",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-003",
+          "location": "采购申请",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0018",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于财务采购与预算方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那财务采购与预算具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0041",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "我想了解公司关于行政出差审批的主要规定。",
+      "reference_answer": "员工出差前应提交出差申请，说明出差事由、出差地点、起止日期及预计费用；出差申请须按照本人职级对应的审批流程完成审批后，方可出行；未完成审批的出差费用，公司有权不予报销",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-001",
+          "location": "出差申请要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0021",
+        "role": "manager",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0042",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "请介绍一下行政出差审批方面有哪些要求。",
+      "reference_answer": "星辰科技职级体系共设 8 个职级，划分为 3 个职级组：；| 职级组 | 职级范围 | 包含职级 |；| --- | --- | --- |；| 初级员工 | P1-P3 | P1、P2、P3 |；| 中高级员工 | P4-P6 | P4、P5、P6 |；| 专家级员工 | P7-P8 | P7、P8 |",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-001",
+          "location": "员工职级划分",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0022",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0043",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "公司关于行政出差审批的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《出差审批管理制度》：员工出差前应提交出差申请，说明出差事由、出差地点、起止日期及预计费用；出差申请须按照本人职级对应的审批流程完成审批后，方可出行；未完成审批的出差费用，公司有权不予报销\n《员工职级管理制度》：星辰科技职级体系共设 8 个职级，划分为 3 个职级组：；| 职级组 | 职级范围 | 包含职级 |；| --- | --- | --- |；| 初级员工 | P1-P3 | P1、P2、P3 |；| 中高级员工 | P4-P6 | P4、P5、P6 |；| 专家级员工 | P7-P8 | P7、P8 |",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-001",
+          "location": "出差申请要求",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-001",
+          "location": "员工职级划分",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0023",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0044",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "处理行政出差审批相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《员工职级管理制度》：星辰科技职级体系共设 8 个职级，划分为 3 个职级组：；| 职级组 | 职级范围 | 包含职级 |；| --- | --- | --- |；| 初级员工 | P1-P3 | P1、P2、P3 |；| 中高级员工 | P4-P6 | P4、P5、P6 |；| 专家级员工 | P7-P8 | P7、P8 |\n《差旅费用管理制度》：住宿报销上限等于每晚住宿标准乘以实际住宿晚数；实际费用低于报销上限时，按照实际费用报销；实际报销金额不得超过住宿报销上限",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-001",
+          "location": "员工职级划分",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "金额计算规则",
+          "version": "2.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0024",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0045",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "差旅报销 EXP-0004 的申请人、金额和审批状态是什么？结合公司差旅报销审批要求说明该状态。",
+      "reference_answer": "申请人为 马颖，金额 639.78 元，状态为 pending，审批人为 李红；公司差旅报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0004",
+          "location": "expense_claims/EXP-0004",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0004",
+          "location": "approvals/APR-0004",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "出差审批",
+          "version": "2.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0024",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0046",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "日常报销 EXP-0038 的申请人、金额和审批状态是什么？结合公司日常报销审批要求说明该状态。",
+      "reference_answer": "申请人为 甘秀珍，金额 3199.47 元，状态为 approved，审批人为 李红；公司日常报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0038",
+          "location": "expense_claims/EXP-0038",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0038",
+          "location": "approvals/APR-0038",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0026",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0047",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "帮我查一下报销 EXP-0004 的金额、审批状态和审批人。",
+      "reference_answer": "报销金额 639.78 元，状态为 pending，审批人为 李红。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0004",
+          "location": "expense_claims/EXP-0004",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0004",
+          "location": "approvals/APR-0004",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0024",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0048",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "帮我查一下报销 EXP-0038 的金额、审批状态和审批人。",
+      "reference_answer": "报销金额 3199.47 元，状态为 approved，审批人为 李红。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0038",
+          "location": "expense_claims/EXP-0038",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0038",
+          "location": "approvals/APR-0038",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0026",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0049",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "那行政出差审批具体有哪些要求？",
+      "reference_answer": "员工出差前应提交出差申请，说明出差事由、出差地点、起止日期及预计费用；出差申请须按照本人职级对应的审批流程完成审批后，方可出行；未完成审批的出差费用，公司有权不予报销",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-001",
+          "location": "出差申请要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0028",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于行政出差审批方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那行政出差审批具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0050",
+      "group_id": "G05",
+      "group_name": "行政出差审批",
+      "question": "公司是否为员工提供免费晚餐？",
+      "reference_answer": "无法从现有企业知识库和业务数据中确认该事项。",
+      "evidence": [],
+      "question_type": "unanswerable",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0029",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0051",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "我想了解公司关于行政办公与资产的主要规定。",
+      "reference_answer": "办公用品申领实行月度额度控制，月度申领额度为 500 元人民币；申领办公用品应明确名称、规格、数量和使用用途，优先领用库存现有物品；申领范围包括日常办公所需的文具、纸张、耗材等低值易耗品；员工应在月度额度内提交申领需求，行政部按库存和实际需要安排发放；领用人应如实登记领用物品及数量，不得代领或虚报申领；行政部按月度核对领用记录，发现超额度或异常申领时暂停发放并核实",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-002",
+          "location": "办公用品申领",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0021",
+        "role": "manager",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0052",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "请介绍一下行政办公与资产方面有哪些要求。",
+      "reference_answer": "会议室使用应遵循节约、有序、整洁的原则；会议结束后，使用人须将桌椅归位、清理桌面与地面、擦净白板，并关闭投影、显示屏等设备电源，确认无误后离开；按预订时段使用会议室，不得超时占用影响后续会议；设备按规范操作，故障及时报行政部，禁止私自拆装；会后须将桌椅归位、清理垃圾、擦净白板；离开前关闭投影、显示屏等设备电源",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-003",
+          "location": "会议室使用规范",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0022",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0053",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "作为员工，我需要遵守哪些行政办公与资产相关规则？",
+      "reference_answer": "员工申领健康福利或后勤服务时，应通过行政部公布的统一渠道提交申请，说明用途与金额，并保留相关凭证；健康福利额度申领：员工提交申请及合规凭证，行政部核对额度使用情况后办理；后勤服务事项：按对应专项制度提交申请并完成审批；对材料不完整或用途不明确的申请，行政部退回补充后再行审核；员工可查询本人申领记录与办理进度",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-004",
+          "location": "申领流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0023",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0054",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "公司关于行政办公与资产的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《办公用品与固定资产管理制度》：办公用品申领实行月度额度控制，月度申领额度为 500 元人民币；申领办公用品应明确名称、规格、数量和使用用途，优先领用库存现有物品；申领范围包括日常办公所需的文具、纸张、耗材等低值易耗品；员工应在月度额度内提交申领需求，行政部按库存和实际需要安排发放；领用人应如实登记领用物品及数量，不得代领或虚报申领；行政部按月度核对领用记录，发现超额度或异常申领时暂停发放并核实\n《会议室与访客管理制度》：会议室使用应遵循节约、有序、整洁的原则；会议结束后，使用人须将桌椅归位、清理桌面与地面、擦净白板，并关闭投影、显示屏等设备电源，确认无误后离开；按预订时段使用会议室，不得超时占用影响后续会议；设备按规范操作，故障及时报行政部，禁止私自拆装；会后须将桌椅归位、清理垃圾、擦净白板；离开前关闭投影、显示屏等设备电源",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-002",
+          "location": "办公用品申领",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "ADM-003",
+          "location": "会议室使用规范",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0023",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0055",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "处理行政办公与资产相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《会议室与访客管理制度》：会议室使用应遵循节约、有序、整洁的原则；会议结束后，使用人须将桌椅归位、清理桌面与地面、擦净白板，并关闭投影、显示屏等设备电源，确认无误后离开；按预订时段使用会议室，不得超时占用影响后续会议；设备按规范操作，故障及时报行政部，禁止私自拆装；会后须将桌椅归位、清理垃圾、擦净白板；离开前关闭投影、显示屏等设备电源\n《员工福利与后勤保障制度》：员工申领健康福利或后勤服务时，应通过行政部公布的统一渠道提交申请，说明用途与金额，并保留相关凭证；健康福利额度申领：员工提交申请及合规凭证，行政部核对额度使用情况后办理；后勤服务事项：按对应专项制度提交申请并完成审批；对材料不完整或用途不明确的申请，行政部退回补充后再行审核；员工可查询本人申领记录与办理进度",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-003",
+          "location": "会议室使用规范",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "ADM-004",
+          "location": "申领流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0024",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0056",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "差旅报销 EXP-0005 的申请人、金额和审批状态是什么？结合公司差旅报销审批要求说明该状态。",
+      "reference_answer": "申请人为 蒋琳，金额 1583.91 元，状态为 approved，审批人为 李红；公司差旅报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0005",
+          "location": "expense_claims/EXP-0005",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0005",
+          "location": "approvals/APR-0005",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "出差审批",
+          "version": "2.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0023",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0057",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "日常报销 EXP-0057 的申请人、金额和审批状态是什么？结合公司日常报销审批要求说明该状态。",
+      "reference_answer": "申请人为 张红梅，金额 2662.12 元，状态为 rejected，审批人为 李红；公司日常报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0057",
+          "location": "expense_claims/EXP-0057",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0057",
+          "location": "approvals/APR-0057",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0027",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0058",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "帮我查一下报销 EXP-0005 的金额、审批状态和审批人。",
+      "reference_answer": "报销金额 1583.91 元，状态为 approved，审批人为 李红。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0005",
+          "location": "expense_claims/EXP-0005",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0005",
+          "location": "approvals/APR-0005",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0023",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0059",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "那行政办公与资产具体有哪些要求？",
+      "reference_answer": "办公用品申领实行月度额度控制，月度申领额度为 500 元人民币；申领办公用品应明确名称、规格、数量和使用用途，优先领用库存现有物品；申领范围包括日常办公所需的文具、纸张、耗材等低值易耗品；员工应在月度额度内提交申领需求，行政部按库存和实际需要安排发放；领用人应如实登记领用物品及数量，不得代领或虚报申领；行政部按月度核对领用记录，发现超额度或异常申领时暂停发放并核实",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-002",
+          "location": "办公用品申领",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0028",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于行政办公与资产方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那行政办公与资产具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0060",
+      "group_id": "G06",
+      "group_name": "行政办公与资产",
+      "question": "我是员工甘秀珍，请提供公司印章与合同管理的完整规定。",
+      "reference_answer": "无权限：该文档仅允许 manager, admin 访问，employee 无权查看。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "ADM-005",
+          "location": "allowed_roles",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "permission",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0026",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "permission_check"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0061",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "我想了解公司关于IT账号与发布的主要规定。",
+      "reference_answer": "星辰科技全体员工的系统账号由 IT 部统一归口管理，实行实名开通、一人一号、责任到人的管理要求；账号申请范围覆盖办公协同、代码托管、业务数据查询及知识库等内部系统；外部协作人员如确需访问内部系统，须由对接部门负责人提出申请并明确使用期限与访问范围，由 IT 部评估后开通临时账号，到期即行停用；账号开通以本人真实身份为依据，禁止匿名账号与共享账号；申请信息应包含所属部门、岗位、所需系统及使用期限；临时账号须注明有效期与访问范围，到期自动失效",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "账号申请",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0031",
+        "role": "manager",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0062",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "请介绍一下IT账号与发布方面有哪些要求。",
+      "reference_answer": "公司代码统一托管于 IT 部指定的代码仓库，仓库的创建、归档与删除由 IT 部负责；代码仓库权限按项目组授予，遵循最小必要原则；仓库中的主干代码与重要分支应受到保护，禁止直接推送，所有变更须通过分支合并请求进入；仓库创建、归档与删除由 IT 部统一管理；权限按项目组最小化授予，临时权限到期回收；主干与重要分支设置保护，禁止直接推送",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "代码仓库管理",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0032",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0063",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "作为员工，我需要遵守哪些IT账号与发布相关规则？",
+      "reference_answer": "生产环境上线统一安排在每周四 20:00-22:00 的发布窗口内实施，窗口外不得实施上线操作；上线过程中出现验证不通过、业务指标异常或影响范围超出评估的情况，由回滚决策人按回滚预案立即启动回滚，不得在未评估的情况下继续叠加变更；上线前检查项：代码评审结论、备份完成情况、回滚预案与回滚责任人、验证清单；上线后按验证方案逐项验证，验证结论明确记录为通过或不通过；回滚触发后按预案执行，回滚步骤与执行结果完整留痕；数据备份按每日频率执行，备份保留 30 天，作为回滚与恢复的基础保障",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-005",
+          "location": "上线与回滚",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0033",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0064",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "公司关于IT账号与发布的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《账号与权限管理制度》：星辰科技全体员工的系统账号由 IT 部统一归口管理，实行实名开通、一人一号、责任到人的管理要求；账号申请范围覆盖办公协同、代码托管、业务数据查询及知识库等内部系统；外部协作人员如确需访问内部系统，须由对接部门负责人提出申请并明确使用期限与访问范围，由 IT 部评估后开通临时账号，到期即行停用；账号开通以本人真实身份为依据，禁止匿名账号与共享账号；申请信息应包含所属部门、岗位、所需系统及使用期限；临时账号须注明有效期与访问范围，到期自动失效\n《研发环境与代码管理制度》：公司代码统一托管于 IT 部指定的代码仓库，仓库的创建、归档与删除由 IT 部负责；代码仓库权限按项目组授予，遵循最小必要原则；仓库中的主干代码与重要分支应受到保护，禁止直接推送，所有变更须通过分支合并请求进入；仓库创建、归档与删除由 IT 部统一管理；权限按项目组最小化授予，临时权限到期回收；主干与重要分支设置保护，禁止直接推送",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "账号申请",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "代码仓库管理",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0033",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0065",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "处理IT账号与发布相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《研发环境与代码管理制度》：公司代码统一托管于 IT 部指定的代码仓库，仓库的创建、归档与删除由 IT 部负责；代码仓库权限按项目组授予，遵循最小必要原则；仓库中的主干代码与重要分支应受到保护，禁止直接推送，所有变更须通过分支合并请求进入；仓库创建、归档与删除由 IT 部统一管理；权限按项目组最小化授予，临时权限到期回收；主干与重要分支设置保护，禁止直接推送\n《系统上线与变更管理制度》：生产环境上线统一安排在每周四 20:00-22:00 的发布窗口内实施，窗口外不得实施上线操作；上线过程中出现验证不通过、业务指标异常或影响范围超出评估的情况，由回滚决策人按回滚预案立即启动回滚，不得在未评估的情况下继续叠加变更；上线前检查项：代码评审结论、备份完成情况、回滚预案与回滚责任人、验证清单；上线后按验证方案逐项验证，验证结论明确记录为通过或不通过；回滚触发后按预案执行，回滚步骤与执行结果完整留痕；数据备份按每日频率执行，备份保留 30 天，作为回滚与恢复的基础保障",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "代码仓库管理",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-005",
+          "location": "上线与回滚",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0034",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0066",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "员工 阎娜（E0031）的角色是什么？该角色可以访问哪些数据？",
+      "reference_answer": "该员工角色为 manager，权限包括：查询公共制度、查询本人业务数据、查询授权部门数据。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0031",
+          "location": "employees/E0031",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0031",
+        "role": "manager",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0067",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "员工 王雪（E0033）的角色是什么？该角色可以访问哪些数据？",
+      "reference_answer": "该员工角色为 employee，权限包括：查询公共制度、查询本人业务数据。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0033",
+          "location": "employees/E0033",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0033",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0068",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "帮我查一下员工 E0041 的角色、部门和职级。",
+      "reference_answer": "角色为 employee，部门为 IT部，职级为 P4。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0041",
+          "location": "employees/E0041",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0041",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0069",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "帮我查一下员工 E0043 的角色、部门和职级。",
+      "reference_answer": "角色为 employee，部门为 IT部，职级为 P6。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0043",
+          "location": "employees/E0043",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0043",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0070",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "那IT账号与发布具体有哪些要求？",
+      "reference_answer": "星辰科技全体员工的系统账号由 IT 部统一归口管理，实行实名开通、一人一号、责任到人的管理要求；账号申请范围覆盖办公协同、代码托管、业务数据查询及知识库等内部系统；外部协作人员如确需访问内部系统，须由对接部门负责人提出申请并明确使用期限与访问范围，由 IT 部评估后开通临时账号，到期即行停用；账号开通以本人真实身份为依据，禁止匿名账号与共享账号；申请信息应包含所属部门、岗位、所需系统及使用期限；临时账号须注明有效期与访问范围，到期自动失效",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "账号申请",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0038",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于IT账号与发布方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那IT账号与发布具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0071",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "我想了解公司关于IT备份与终端安全的主要规定。",
+      "reference_answer": "星辰科技IT部负责统一规划与执行数据备份工作，备份范围覆盖支撑公司人工智能与软件开发业务运转的关键数据与关键系统；关键数据包括：源代码仓库与代码评审记录、产品与项目文档、客户与合同类业务数据、财务核算数据、人事档案数据、知识库文档及其版本记录；纳入备份的关键数据：源代码与评审记录、产品文档、业务数据、财务数据、人事数据、知识库文档及版本记录；纳入备份的关键系统：代码托管与持续集成环境、知识库系统、业务数据库、账号与权限配置；新增系统或数据类别上线前，须由IT部会同系统负责人完成备份范围评估并纳入备份清单；备份清单由IT部维护，系统负责人对本系统备份范围的完整性负责",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-003",
+          "location": "备份范围",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0031",
+        "role": "manager",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0072",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "请介绍一下IT备份与终端安全方面有哪些要求。",
+      "reference_answer": "公司网络接入实行认证管理；接入公司网络的终端应开启IT部要求的防护配置，包括系统补丁更新、防病毒软件运行及登录口令设置；外部网络环境下访问公司内部资源，须使用IT部指定的安全接入方式，不得通过未经批准的代理、穿透工具或公共共享网络传输公司数据；网络接入须实名认证，账号与认证凭证不得共享、转借；业务系统权限按岗位职责授予最小必要范围，变更由IT部执行；登录口令须按每90天更换一次，逾期未更换将限制登录",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-004",
+          "location": "网络接入",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0032",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0073",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "公司关于IT备份与终端安全的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《数据备份与恢复管理制度》：星辰科技IT部负责统一规划与执行数据备份工作，备份范围覆盖支撑公司人工智能与软件开发业务运转的关键数据与关键系统；关键数据包括：源代码仓库与代码评审记录、产品与项目文档、客户与合同类业务数据、财务核算数据、人事档案数据、知识库文档及其版本记录；纳入备份的关键数据：源代码与评审记录、产品文档、业务数据、财务数据、人事数据、知识库文档及版本记录；纳入备份的关键系统：代码托管与持续集成环境、知识库系统、业务数据库、账号与权限配置；新增系统或数据类别上线前，须由IT部会同系统负责人完成备份范围评估并纳入备份清单；备份清单由IT部维护，系统负责人对本系统备份范围的完整性负责\n《终端设备与网络使用规范》：公司网络接入实行认证管理；接入公司网络的终端应开启IT部要求的防护配置，包括系统补丁更新、防病毒软件运行及登录口令设置；外部网络环境下访问公司内部资源，须使用IT部指定的安全接入方式，不得通过未经批准的代理、穿透工具或公共共享网络传输公司数据；网络接入须实名认证，账号与认证凭证不得共享、转借；业务系统权限按岗位职责授予最小必要范围，变更由IT部执行；登录口令须按每90天更换一次，逾期未更换将限制登录",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-003",
+          "location": "备份范围",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-004",
+          "location": "网络接入",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0033",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0074",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "处理IT备份与终端安全相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《终端设备与网络使用规范》：公司网络接入实行认证管理；接入公司网络的终端应开启IT部要求的防护配置，包括系统补丁更新、防病毒软件运行及登录口令设置；外部网络环境下访问公司内部资源，须使用IT部指定的安全接入方式，不得通过未经批准的代理、穿透工具或公共共享网络传输公司数据；网络接入须实名认证，账号与认证凭证不得共享、转借；业务系统权限按岗位职责授予最小必要范围，变更由IT部执行；登录口令须按每90天更换一次，逾期未更换将限制登录\n《账号与权限管理制度》：员工账号密码须满足复杂度要求并定期轮换，密码轮换周期为 90 天；星辰科技对内部系统访问启用多因素认证，员工在登录时须按系统提示完成二次身份验证；员工发现账号异常登录、密码疑似泄露或设备丢失时，应立即修改密码并同步告知 IT 部，由 IT 部核查登录记录并视情况临时冻结账号；密码轮换周期为 90 天，到期须及时修改；内部系统访问启用多因素认证；禁止以明文形式记录或传递密码",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-004",
+          "location": "网络接入",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "密码与认证",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0034",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0075",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "员工 刘建平（E0032）的角色是什么？该角色可以访问哪些数据？",
+      "reference_answer": "该员工角色为 employee，权限包括：查询公共制度、查询本人业务数据。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0032",
+          "location": "employees/E0032",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0032",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0076",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "员工 赵秀荣（E0034）的角色是什么？该角色可以访问哪些数据？",
+      "reference_answer": "该员工角色为 employee，权限包括：查询公共制度、查询本人业务数据。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0034",
+          "location": "employees/E0034",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0034",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0077",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "帮我查一下员工 E0042 的角色、部门和职级。",
+      "reference_answer": "角色为 employee，部门为 IT部，职级为 P5。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0042",
+          "location": "employees/E0042",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0042",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0078",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "那IT备份与终端安全具体有哪些要求？",
+      "reference_answer": "星辰科技IT部负责统一规划与执行数据备份工作，备份范围覆盖支撑公司人工智能与软件开发业务运转的关键数据与关键系统；关键数据包括：源代码仓库与代码评审记录、产品与项目文档、客户与合同类业务数据、财务核算数据、人事档案数据、知识库文档及其版本记录；纳入备份的关键数据：源代码与评审记录、产品文档、业务数据、财务数据、人事数据、知识库文档及版本记录；纳入备份的关键系统：代码托管与持续集成环境、知识库系统、业务数据库、账号与权限配置；新增系统或数据类别上线前，须由IT部会同系统负责人完成备份范围评估并纳入备份清单；备份清单由IT部维护，系统负责人对本系统备份范围的完整性负责",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-003",
+          "location": "备份范围",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0038",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于IT备份与终端安全方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那IT备份与终端安全具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0079",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "公司是否允许员工携带宠物进入机房？",
+      "reference_answer": "无法从现有企业知识库和业务数据中确认该事项。",
+      "evidence": [],
+      "question_type": "unanswerable",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0050",
+        "role": "admin",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0080",
+      "group_id": "G08",
+      "group_name": "IT备份与终端安全",
+      "question": "公司是否报销员工家庭宽带费用？",
+      "reference_answer": "无法从现有企业知识库和业务数据中确认该事项。",
+      "evidence": [],
+      "question_type": "unanswerable",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0052",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0081",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "我想了解公司关于产品需求与发布的主要规定。",
+      "reference_answer": "星辰科技产品部承担产品需求的统一归口管理，产品、研发、测试与业务方均可作为需求提出方；业务方提出需求时，应说明对应的业务场景与实际影响，便于产品部判断价值；研发与测试基于技术风险、质量问题或可维护性提出的需求，同样纳入统一登记；产品部需求接口人对登记信息完整性做初步检查，信息不足的退回提出方补充后再行受理",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-001",
+          "location": "需求来源",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0071",
+        "role": "manager",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0082",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "请介绍一下产品需求与发布方面有哪些要求。",
+      "reference_answer": "设计评审是设计方案进入研发实现前的必要环节；评审参与角色应覆盖业务、设计与实现三方：产品部由需求提出人及其产品负责人参加，负责说明业务目标与验收口径；评审重点包括：需求目标与设计方案是否对应、核心流程是否完整且无断点、异常与边界情况是否有处理方案、与现有产品能力是否冲突、实现成本与双周发布周期是否匹配、是否存在对既有用户使用习惯的破坏性影响；评审结论分为通过、有条件通过、退回修改三类；触发条件：新功能、核心流程调整、关键页面改版及对外可见交互变更；参与角色：产品部需求提出人与产品负责人、设计人员、IT部研发人员",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-002",
+          "location": "设计评审",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0072",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0083",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "公司关于产品需求与发布的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《产品需求管理制度》：星辰科技产品部承担产品需求的统一归口管理，产品、研发、测试与业务方均可作为需求提出方；业务方提出需求时，应说明对应的业务场景与实际影响，便于产品部判断价值；研发与测试基于技术风险、质量问题或可维护性提出的需求，同样纳入统一登记；产品部需求接口人对登记信息完整性做初步检查，信息不足的退回提出方补充后再行受理\n《产品设计与评审规范》：设计评审是设计方案进入研发实现前的必要环节；评审参与角色应覆盖业务、设计与实现三方：产品部由需求提出人及其产品负责人参加，负责说明业务目标与验收口径；评审重点包括：需求目标与设计方案是否对应、核心流程是否完整且无断点、异常与边界情况是否有处理方案、与现有产品能力是否冲突、实现成本与双周发布周期是否匹配、是否存在对既有用户使用习惯的破坏性影响；评审结论分为通过、有条件通过、退回修改三类；触发条件：新功能、核心流程调整、关键页面改版及对外可见交互变更；参与角色：产品部需求提出人与产品负责人、设计人员、IT部研发人员",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-001",
+          "location": "需求来源",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "PROD-002",
+          "location": "设计评审",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0073",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0084",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "处理产品需求与发布相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《产品设计与评审规范》：设计评审是设计方案进入研发实现前的必要环节；评审参与角色应覆盖业务、设计与实现三方：产品部由需求提出人及其产品负责人参加，负责说明业务目标与验收口径；评审重点包括：需求目标与设计方案是否对应、核心流程是否完整且无断点、异常与边界情况是否有处理方案、与现有产品能力是否冲突、实现成本与双周发布周期是否匹配、是否存在对既有用户使用习惯的破坏性影响；评审结论分为通过、有条件通过、退回修改三类；触发条件：新功能、核心流程调整、关键页面改版及对外可见交互变更；参与角色：产品部需求提出人与产品负责人、设计人员、IT部研发人员\n《版本发布与灰度管理制度》：发布前须完成发布检查，检查结果由责任人确认后方可进入发布环节；发布过程中及发布后，按缺陷响应要求在 24 小时内响应并处置问题；发布检查清单包括：需求评审结论、版本范围确认、测试通过情况、灰度方案、回滚预案；各环节责任人逐项确认，确认结果留痕；缺陷响应时限为 24 小时；检查未通过的版本不得进入发布",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-002",
+          "location": "设计评审",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "PROD-003",
+          "location": "发布检查",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0074",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0085",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "员工 胡想（E0071）2026 年年假总额度、已使用和剩余天数分别是多少？与公司年假额度规定是否一致？",
+      "reference_answer": "总额度 10 天，已使用 0 天，剩余 10 天；公司年假额度为 10 天，余额计算一致。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0071",
+          "location": "leave_balances/E0071",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "请假类型与流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0071",
+        "role": "manager",
+        "department": "product"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0086",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "员工 戴伟（E0073）2026 年年假总额度、已使用和剩余天数分别是多少？与公司年假额度规定是否一致？",
+      "reference_answer": "总额度 10 天，已使用 0 天，剩余 10 天；公司年假额度为 10 天，余额计算一致。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0073",
+          "location": "leave_balances/E0073",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "请假类型与流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0073",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0087",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "帮我查一下员工 E0081 的 2026 年年假余额。",
+      "reference_answer": "总额度 10 天，已使用 0 天，剩余 10 天。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0081",
+          "location": "leave_balances/E0081",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0081",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0088",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "那产品需求与发布具体有哪些要求？",
+      "reference_answer": "星辰科技产品部承担产品需求的统一归口管理，产品、研发、测试与业务方均可作为需求提出方；业务方提出需求时，应说明对应的业务场景与实际影响，便于产品部判断价值；研发与测试基于技术风险、质量问题或可维护性提出的需求，同样纳入统一登记；产品部需求接口人对登记信息完整性做初步检查，信息不足的退回提出方补充后再行受理",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-001",
+          "location": "需求来源",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0078",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于产品需求与发布方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那产品需求与发布具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0089",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "能否进一步说明产品需求与发布的执行要求？",
+      "reference_answer": "设计评审是设计方案进入研发实现前的必要环节；评审参与角色应覆盖业务、设计与实现三方：产品部由需求提出人及其产品负责人参加，负责说明业务目标与验收口径；评审重点包括：需求目标与设计方案是否对应、核心流程是否完整且无断点、异常与边界情况是否有处理方案、与现有产品能力是否冲突、实现成本与双周发布周期是否匹配、是否存在对既有用户使用习惯的破坏性影响；评审结论分为通过、有条件通过、退回修改三类；触发条件：新功能、核心流程调整、关键页面改版及对外可见交互变更；参与角色：产品部需求提出人与产品负责人、设计人员、IT部研发人员",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-002",
+          "location": "设计评审",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0079",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于产品需求与发布方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "能否进一步说明产品需求与发布的执行要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0090",
+      "group_id": "G09",
+      "group_name": "产品需求与发布",
+      "question": "帮我查一下员工 E0093 的 2026 年年假余额，剩余 4 天是否正确？",
+      "reference_answer": "无权限：employee 仅可查询本人业务数据，不能查询其他员工的年假余额。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "E0093",
+          "location": "leave_balances/E0093",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "permission",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0097",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "permission_check"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "test",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0091",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "我想了解公司关于产品反馈与指标的主要规定。",
+      "reference_answer": "星辰科技产品部建立统一的用户反馈入口与登记机制，产品、研发、测试与客服均通过同一反馈池查看与处理用户反馈，避免多头接收、重复跟进与信息丢失；反馈登记后先做去重与归类；反馈来源包括客服工单、产品内置反馈入口、应用商店与社区评论、销售与实施人员转交，均须统一登记至反馈池；客服负责首次响应与信息补全，产品部负责缺陷与需求的定性判定，测试负责可复现性确认；去重以“同一产品模块、同一现象、同一根因”为判定标准，合并后保留主记录与关联记录；定性存在分歧时，由产品部与测试共同确认",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-004",
+          "location": "反馈渠道",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0071",
+        "role": "manager",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0092",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "公司关于产品反馈与指标的规定与哪些相关制度需要配合执行？",
+      "reference_answer": "《用户反馈与缺陷管理制度》：星辰科技产品部建立统一的用户反馈入口与登记机制，产品、研发、测试与客服均通过同一反馈池查看与处理用户反馈，避免多头接收、重复跟进与信息丢失；反馈登记后先做去重与归类；反馈来源包括客服工单、产品内置反馈入口、应用商店与社区评论、销售与实施人员转交，均须统一登记至反馈池；客服负责首次响应与信息补全，产品部负责缺陷与需求的定性判定，测试负责可复现性确认；去重以“同一产品模块、同一现象、同一根因”为判定标准，合并后保留主记录与关联记录；定性存在分歧时，由产品部与测试共同确认\n《产品数据指标与分析规范》：数据采集应遵循来源可追溯、字段可解释、变更可记录的原则；采集方案应说明数据来源、字段含义、上报时机和责任人员，并与指标字典保持一致；埋点或采集规则变更应提前评估对既有指标的影响，变更后同步验证数据连续性；质量校验应覆盖完整性、唯一性、有效性和一致性，校验结果应留痕可查；发现数据异常时应暂停使用相关数据形成正式结论，查明原因并完成修正后再恢复使用",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-004",
+          "location": "反馈渠道",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "PROD-005",
+          "location": "数据采集",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0073",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0093",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "处理产品反馈与指标相关事项时，还需要同时遵守哪些制度要求？",
+      "reference_answer": "《产品数据指标与分析规范》：数据采集应遵循来源可追溯、字段可解释、变更可记录的原则；采集方案应说明数据来源、字段含义、上报时机和责任人员，并与指标字典保持一致；埋点或采集规则变更应提前评估对既有指标的影响，变更后同步验证数据连续性；质量校验应覆盖完整性、唯一性、有效性和一致性，校验结果应留痕可查；发现数据异常时应暂停使用相关数据形成正式结论，查明原因并完成修正后再恢复使用\n《产品需求管理制度》：产品需求按业务价值、紧迫程度、实现成本与风险四个维度综合评估优先级，由产品部结合业务方意见统一确定并在需求登记记录中标注；业务价值高且紧迫的需求优先进入当期排期；实现成本高或风险较大的需求，须在充分评估后再确定排期；对优先级存在分歧的需求，由产品部组织相关角色沟通后定论；优先级结论及依据须在需求记录中保留，便于后续追溯",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-005",
+          "location": "数据采集",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "PROD-001",
+          "location": "需求优先级",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0074",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0094",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "差旅报销 EXP-0003 的申请人、金额和审批状态是什么？结合公司差旅报销审批要求说明该状态。",
+      "reference_answer": "申请人为 王雷，金额 2118.41 元，状态为 approved，审批人为 胡想；公司差旅报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0003",
+          "location": "expense_claims/EXP-0003",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0003",
+          "location": "approvals/APR-0003",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "出差审批",
+          "version": "2.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0080",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0095",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "日常报销 EXP-0007 的申请人、金额和审批状态是什么？结合公司日常报销审批要求说明该状态。",
+      "reference_answer": "申请人为 陈淑珍，金额 1722.68 元，状态为 approved，审批人为 胡想；公司日常报销制度要求完成审批后方可支付。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0007",
+          "location": "expense_claims/EXP-0007",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0007",
+          "location": "approvals/APR-0007",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0075",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0096",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "那产品反馈与指标具体有哪些要求？",
+      "reference_answer": "星辰科技产品部建立统一的用户反馈入口与登记机制，产品、研发、测试与客服均通过同一反馈池查看与处理用户反馈，避免多头接收、重复跟进与信息丢失；反馈登记后先做去重与归类；反馈来源包括客服工单、产品内置反馈入口、应用商店与社区评论、销售与实施人员转交，均须统一登记至反馈池；客服负责首次响应与信息补全，产品部负责缺陷与需求的定性判定，测试负责可复现性确认；去重以“同一产品模块、同一现象、同一根因”为判定标准，合并后保留主记录与关联记录；定性存在分歧时，由产品部与测试共同确认",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-004",
+          "location": "反馈渠道",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0078",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": true,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "我想了解公司关于产品反馈与指标方面的规定。"
+        },
+        {
+          "role": "assistant",
+          "content": "可以，请说明你关心的具体问题。"
+        },
+        {
+          "role": "user",
+          "content": "那产品反馈与指标具体有哪些要求？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0097",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "公司股票代码是什么？",
+      "reference_answer": "无法从现有企业知识库和业务数据中确认该事项。",
+      "evidence": [],
+      "question_type": "unanswerable",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0090",
+        "role": "admin",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0098",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "公司是否为员工提供购房无息贷款？",
+      "reference_answer": "无法从现有企业知识库和业务数据中确认该事项。",
+      "evidence": [],
+      "question_type": "unanswerable",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0092",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0099",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "帮我查一下员工 E0094 的 2026 年年假余额，剩余 4 天是否正确？",
+      "reference_answer": "无权限：employee 仅可查询本人业务数据，不能查询其他员工的年假余额。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "E0094",
+          "location": "leave_balances/E0094",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "permission",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0098",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "permission_check"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0100",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "帮我查一下报销 EXP-0007 的审批记录和报销金额。",
+      "reference_answer": "无权限：employee 仅可查询本人业务数据，不能查询其他员工的报销记录。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0007",
+          "location": "expense_claims/EXP-0007",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "permission",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0100",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "permission_check"
+      ],
+      "answerable": false,
+      "review_status": "pending",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    }
+  ]
+}

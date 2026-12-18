@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="890" viewBox="0 0 1200 890" role="img" aria-labelledby="title desc" xml:lang="zh-CN"><title id="title">EnterpriseAgent — 系统总体架构</title><desc id="desc">在线请求、模式分发、授权检索与业务工具、可选证据验证及统一响应。</desc><defs>
+<marker id="flow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#62758D" /></marker>
+<marker id="opt" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#A35C18" /></marker>
+<marker id="data" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#087F80" /></marker>
+</defs><g font-family="Noto Sans CJK SC, Noto Sans SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Droid Sans Fallback, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="890" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="30" y="39" font-size="29" font-weight="700" fill="#172B4D" text-anchor="start">EnterpriseAgent / 系统总体架构</text>
+<text x="30" y="65" font-size="15" font-weight="400" fill="#52637B" text-anchor="start">自适应 Agentic RAG · 在线服务与授权数据访问</text>
+<rect x="30" y="86" width="245" height="527" rx="12" fill="#F5F8FC" stroke="#DCE4EF" stroke-width="1.5" />
+<text x="45" y="109" font-size="13" font-weight="700" fill="#52637B" text-anchor="start">01  接入与分发</text>
+<rect x="315" y="86" width="410" height="527" rx="12" fill="#F5F8FC" stroke="#DCE4EF" stroke-width="1.5" />
+<text x="330" y="109" font-size="13" font-weight="700" fill="#52637B" text-anchor="start">02  执行路径</text>
+<rect x="765" y="86" width="405" height="527" rx="12" fill="#F5F8FC" stroke="#DCE4EF" stroke-width="1.5" />
+<text x="780" y="109" font-size="13" font-weight="700" fill="#52637B" text-anchor="start">03  响应与验证</text>
+<path d="M152 183 V202" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M152 282 V303" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M152 387 V431" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M252 477 H293 V175 H335" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M293 304 H335" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M293 435 H335" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M48 345 H38 V590 H520 V539" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M705 175 H744 V435 H705" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M705 304 H744" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M744 295 H785" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M335 333 H323 V421 H335" fill="none" stroke="#A35C18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#opt)" />
+<path d="M520 355 V387" fill="none" stroke="#A35C18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#opt)" />
+<path d="M970 338 V377" fill="none" stroke="#A35C18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#opt)" />
+<path d="M970 480 V516" fill="none" stroke="#A35C18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#opt)" />
+<path d="M1145 295 H1157 V550 H1145" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<rect x="48" y="125" width="204" height="58" rx="9" fill="#EAF2FC" stroke="#83A7CC" stroke-width="1.5" />
+<text x="63" y="151" font-size="20" font-weight="700" fill="#285B91" text-anchor="start">Streamlit 前端</text>
+<text x="63" y="173" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">HTTP 客户端</text>
+<rect x="48" y="202" width="204" height="80" rx="9" fill="#EAF2FC" stroke="#83A7CC" stroke-width="1.5" />
+<text x="63" y="228" font-size="20" font-weight="700" fill="#285B91" text-anchor="start">FastAPI 后端</text>
+<text x="63" y="250" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">Bearer Token 认证</text>
+<text x="63" y="270" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">可信用户上下文</text>
+<rect x="48" y="303" width="204" height="84" rx="9" fill="#F5F7FA" stroke="#B8C7D8" stroke-width="1.5" />
+<text x="63" y="329" font-size="20" font-weight="700" fill="#172B4D" text-anchor="start">模式与会话</text>
+<text x="63" y="351" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">高效 / 增强验证</text>
+<text x="63" y="371" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">原始 Agentic</text>
+<rect x="48" y="431" width="204" height="91" rx="9" fill="#E8F5F3" stroke="#6BB6B1" stroke-width="1.5" />
+<text x="63" y="457" font-size="20" font-weight="700" fill="#087F80" text-anchor="start">自适应路由</text>
+<text x="63" y="479" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">知识问答 / 单步工具</text>
+<text x="63" y="499" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">/ 多步智能体</text>
+<text x="58" y="416" font-size="13" font-weight="700" fill="#52637B" text-anchor="start">仅自适应模式</text>
+<text x="330" y="578" font-size="13" font-weight="700" fill="#52637B" text-anchor="start">原始 Agentic 模式：绕过路由</text>
+<rect x="335" y="125" width="370" height="100" rx="9" fill="#E8F5F3" stroke="#6BB6B1" stroke-width="1.5" />
+<text x="350" y="151" font-size="20" font-weight="700" fill="#087F80" text-anchor="start">知识问答路径</text>
+<text x="350" y="173" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">默认 Naive，可配置 Advanced</text>
+<text x="350" y="193" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">知识检索 → 生成带引用的回答</text>
+<rect x="335" y="257" width="370" height="98" rx="9" fill="#E8F5F3" stroke="#6BB6B1" stroke-width="1.5" />
+<text x="350" y="283" font-size="20" font-weight="700" fill="#087F80" text-anchor="start">单步智能体</text>
+<text x="350" y="305" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">单次知识检索或业务工具调用</text>
+<text x="350" y="325" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">随后生成回答</text>
+<rect x="335" y="387" width="370" height="152" rx="9" fill="#E8F5F3" stroke="#6BB6B1" stroke-width="1.5" />
+<text x="350" y="413" font-size="20" font-weight="700" fill="#087F80" text-anchor="start">Agentic RAG</text>
+<text x="350" y="435" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">LangGraph：决策 → 执行 → 观察</text>
+<text x="350" y="455" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">有预算约束的多步循环与回答</text>
+<text x="350" y="475" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">可选任务规划 / 检索终止</text>
+<text x="350" y="495" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">详见智能体工作流图</text>
+<text x="520" y="367" font-size="11.5" font-weight="700" fill="#A35C18" text-anchor="middle">仅 Single 返回 unsupported 且未实际执行工具时升级（最多一次）</text>
+<text x="520" y="381" font-size="11.5" font-weight="400" fill="#52637B" text-anchor="middle">permission_denied / not_found 不升级，不绕过权限</text>
+<rect x="785" y="250" width="360" height="88" rx="9" fill="#F5F7FA" stroke="#B8C7D8" stroke-width="1.5" />
+<text x="800" y="276" font-size="20" font-weight="700" fill="#172B4D" text-anchor="start">候选结果</text>
+<text x="800" y="298" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">回答 / 状态 / 授权证据</text>
+<rect x="785" y="377" width="360" height="103" rx="9" fill="#FFF6E9" stroke="#D6AA78" stroke-width="1.5" stroke-dasharray="7 5" />
+<text x="800" y="403" font-size="20" font-weight="700" fill="#A35C18" text-anchor="start">证据验证器</text>
+<text x="800" y="425" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">增强验证模式：仅成功结果</text>
+<text x="800" y="445" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">验证 → 最多一次修正 → 复验</text>
+<text x="800" y="465" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">阻断不安全或无依据的回答</text>
+<rect x="785" y="516" width="360" height="77" rx="9" fill="#EAF2FC" stroke="#83A7CC" stroke-width="1.5" />
+<text x="800" y="542" font-size="20" font-weight="700" fill="#285B91" text-anchor="start">API 统一响应</text>
+<text x="800" y="564" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">回答、引用、安全轨迹、运行指标</text>
+<text x="797" y="362" font-size="13" font-weight="700" fill="#A35C18" text-anchor="start">可选验证</text>
+<text x="795" y="500" font-size="13" font-weight="700" fill="#A35C18" text-anchor="start">通过 / 修正 / 阻断</text>
+<text x="1138" y="237" font-size="13" font-weight="700" fill="#52637B" text-anchor="end">直返 / 非成功跳过</text>
+<text x="48" y="544" font-size="14" font-weight="400" fill="#52637B" text-anchor="start">会话：身份刷新</text>
+<text x="48" y="563" font-size="14" font-weight="400" fill="#52637B" text-anchor="start">可选上下文解析</text>
+<text x="30" y="645" font-size="17" font-weight="700" fill="#172B4D" text-anchor="start">04  共享运行能力</text>
+<rect x="30" y="658" width="1140" height="174" rx="10" fill="#F7FAFC" stroke="#DCE4EF" stroke-width="1.5" />
+<rect x="48" y="674" width="475" height="140" rx="9" fill="#EAF2FC" stroke="#83A7CC" stroke-width="1.5" />
+<text x="63" y="700" font-size="20" font-weight="700" fill="#285B91" text-anchor="start">知识检索</text>
+<text x="63" y="722" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">调用方：知识路径 / 单步 / 多步</text>
+<text x="63" y="742" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">ACL 与有效版本过滤先于 Top-K</text>
+<text x="63" y="762" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">稠密检索（Qdrant）或稠密 + BM25</text>
+<text x="63" y="782" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">混合检索：RRF 融合 → 可选重排</text>
+<rect x="540" y="674" width="350" height="140" rx="9" fill="#EAF2FC" stroke="#83A7CC" stroke-width="1.5" />
+<text x="555" y="700" font-size="20" font-weight="700" fill="#285B91" text-anchor="start">只读业务工具</text>
+<text x="555" y="722" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">调用方：单步 / 多步智能体</text>
+<text x="555" y="742" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">参数、目标、角色与部门权限校验</text>
+<text x="555" y="762" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">5 种工具 → 参数化 SELECT</text>
+<text x="555" y="782" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">MySQL：员工身份与业务记录</text>
+<rect x="907" y="674" width="245" height="140" rx="9" fill="#F5F7FA" stroke="#B8C7D8" stroke-width="1.5" />
+<text x="922" y="700" font-size="20" font-weight="700" fill="#172B4D" text-anchor="start">模型服务</text>
+<text x="922" y="722" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">LLM：路由与生成</text>
+<text x="922" y="742" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">Embedding：向量检索</text>
+<text x="922" y="762" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">Rerank：混合检索</text>
+<text x="922" y="782" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">LLM：可选验证</text>
+<path d="M30 855 H65" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<text x="76" y="860" font-size="14" font-weight="400" fill="#52637B" text-anchor="start">请求与结果流</text>
+<path d="M310 855 H345" fill="none" stroke="#A35C18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#opt)" />
+<text x="356" y="860" font-size="14" font-weight="400" fill="#52637B" text-anchor="start">条件执行</text>
+<text x="1168" y="860" font-size="14" font-weight="400" fill="#52637B" text-anchor="end">离线评估独立于在线链路。</text>
+</g></svg>

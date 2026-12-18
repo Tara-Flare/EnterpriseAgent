@@ -1,0 +1,20 @@
+{
+  "evaluation_version": "1.0",
+  "data_version": "1.0",
+  "sample_count": 100,
+  "type_counts": {
+    "single_document": 25,
+    "cross_document": 20,
+    "multi_hop": 20,
+    "tool_call": 15,
+    "multi_turn": 10,
+    "permission": 5,
+    "unanswerable": 5
+  },
+  "split_counts": {
+    "dev": 30,
+    "test": 70
+  },
+  "review_status": "pending",
+  "note": "候选评估样本，未经人工审核不得作为最终测试集。"
+}

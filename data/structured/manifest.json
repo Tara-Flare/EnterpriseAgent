@@ -1,0 +1,19 @@
+{
+  "data_version": "1.0",
+  "seed": 20260101,
+  "company": "星辰科技",
+  "counts": {
+    "employees": 100,
+    "leave_balances": 100,
+    "leave_records": 300,
+    "expense_claims": 500,
+    "approvals": 500
+  },
+  "files": [
+    "employees.json",
+    "leave_balances.json",
+    "leave_records.json",
+    "expense_claims.json",
+    "approvals.json"
+  ]
+}

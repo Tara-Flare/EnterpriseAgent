@@ -1,0 +1,26 @@
+{
+  "documents": 25,
+  "chunk_size": 512,
+  "chunk_overlap": 64,
+  "skipped_inactive": 0,
+  "strategies": {
+    "fixed_size": {
+      "file": "chunks_fixed.jsonl",
+      "count": 104,
+      "min_length": 123,
+      "max_length": 512,
+      "avg_length": 464.96,
+      "duplicate_rate": 0.0,
+      "oversized_count": 0
+    },
+    "markdown_structure": {
+      "file": "chunks_markdown.jsonl",
+      "count": 138,
+      "min_length": 45,
+      "max_length": 509,
+      "avg_length": 324.41,
+      "duplicate_rate": 0.0,
+      "oversized_count": 0
+    }
+  }
+}

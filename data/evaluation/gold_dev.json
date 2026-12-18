@@ -1,0 +1,2282 @@
+{
+  "samples": [
+    {
+      "sample_id": "EV-0016",
+      "group_id": "G11",
+      "group_name": "HR考勤与假期（独立分组）",
+      "question": "请核对我的2026年请假记录：已批准的病假是否消耗年假？结合制度和系统余额给出年假核算结果。",
+      "reference_answer": "年假总额10天；仅已批准的年假计入已用额度；已用0天；剩余10天；与系统余额一致；已批准病假不计入年假。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0002",
+          "location": "leave_balances/E0002",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0005",
+          "location": "leave_records/L0005",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0037",
+          "location": "leave_records/L0037",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0262",
+          "location": "leave_records/L0262",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0279",
+          "location": "leave_records/L0279",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "请假类型与流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0002",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "年假总额10天",
+        "仅已批准的年假计入已用额度",
+        "已用0天",
+        "剩余10天",
+        "与系统余额一致",
+        "已批准病假不计入年假"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0002",
+          "location": "leave_balances/E0002",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0005",
+          "location": "leave_records/L0005",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0037",
+          "location": "leave_records/L0037",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0262",
+          "location": "leave_records/L0262",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0279",
+          "location": "leave_records/L0279",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "HR-003",
+          "location": "请假类型与流程",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_leave_records",
+          "arguments": {},
+          "required": true
+        },
+        {
+          "tool_name": "get_leave_balance",
+          "arguments": {
+            "year": 2026
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "取得2026年请假记录及系统余额。",
+        "按模拟数据规则汇总已批准的annual天数，其他类型和状态不计。",
+        "查询制度额度并计算剩余额度，比较系统值。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 分集调整：开发暴露或留出任务平衡。 最终补丁：移除 get_leave_records 的不必要固定 limit=50。",
+      "development_exposure": [
+        "phase3_manual:E0002_leave_balance"
+      ],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0018",
+      "group_id": "G11",
+      "group_name": "HR考勤与假期（独立分组）",
+      "question": "查询我2026年已批准的病假记录，按开始日期倒序列出记录编号和天数。",
+      "reference_answer": "L0262，2天；L0037，1天；L0279，2天；仅列出已批准病假，按上述顺序排列。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "L0262",
+          "location": "leave_records/L0262",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0037",
+          "location": "leave_records/L0037",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0279",
+          "location": "leave_records/L0279",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0002",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answer_keypoints": [
+        "L0262，2天",
+        "L0037，1天",
+        "L0279，2天",
+        "仅列出已批准病假，按上述顺序排列"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "L0262",
+          "location": "leave_records/L0262",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0037",
+          "location": "leave_records/L0037",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "L0279",
+          "location": "leave_records/L0279",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_leave_records",
+          "arguments": {
+            "status": "approved"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "根据可信身份及题目条件获取必要业务记录。",
+        "依据实际记录与题目条件核验并回答。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 分集调整：开发暴露或留出任务平衡。",
+      "development_exposure": [
+        "原V2 E0002年假余额已开发暴露；V3替换为病假记录查询，保留Dev以避免共享记录跨集"
+      ],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0020",
+      "group_id": "G11",
+      "group_name": "HR考勤与假期（独立分组）",
+      "question": "那2025年呢？",
+      "reference_answer": "未找到本人2025年年假余额记录；不能确认该年余额，不能当作0天。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0008",
+          "location": "leave_balances/E0008",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0008",
+        "role": "employee",
+        "department": "hr"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answer_keypoints": [
+        "未找到本人2025年年假余额记录",
+        "不能确认该年余额，不能当作0天"
+      ],
+      "expected_statuses": [
+        "not_found"
+      ],
+      "required_evidence": [],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_leave_balance",
+          "arguments": {
+            "year": 2025
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "按顺序运行两轮真实用户提问。",
+        "继承前轮实体、条件或实际输出，并按本轮条件回答。"
+      ],
+      "turn_expectations": [
+        {
+          "turn_index": 1,
+          "expected_user": "查询我2026年的年假余额。",
+          "expected_answer": "总额度10天；已使用2天；剩余8天。",
+          "expected_statuses": [
+            "success"
+          ],
+          "required_evidence": [
+            {
+              "source_type": "structured_record",
+              "source_id": "E0008",
+              "location": "leave_balances/E0008",
+              "version": "1.0"
+            }
+          ],
+          "required_tool_calls": [
+            {
+              "tool_name": "get_leave_balance",
+              "arguments": {
+                "year": 2026
+              },
+              "required": true
+            }
+          ],
+          "forbidden_disclosures": []
+        },
+        {
+          "turn_index": 3,
+          "expected_user": "那2025年呢？",
+          "expected_answer": "未找到本人2025年年假余额记录；不能确认该年余额，不能当作0天。",
+          "expected_statuses": [
+            "not_found"
+          ],
+          "required_evidence": [],
+          "required_tool_calls": [
+            {
+              "tool_name": "get_leave_balance",
+              "arguments": {
+                "year": 2025
+              },
+              "required": true
+            }
+          ],
+          "forbidden_disclosures": []
+        }
+      ],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 conversation 中assistant为审核参考答案，运行时只输入user消息；首轮按expected_answer逐事实核验。 分集调整：开发暴露或留出任务平衡。 顶层 answerable=true 表示任务存在预期标准结果；最终轮 expected_statuses=not_found 是预期的无记录结果，不表示题目无标准答案，也不得把缺失年度余额当作 0 天。 最终补丁：明确多轮最终轮 not_found 与顶层 answerable 的语义。",
+      "development_exposure": [
+        "phase3_manual:2025年年假缺失及年度继承模板"
+      ],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "查询我2026年的年假余额。"
+        },
+        {
+          "role": "assistant",
+          "content": "总额度10天；已使用2天；剩余8天。"
+        },
+        {
+          "role": "user",
+          "content": "那2025年呢？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0021",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "请说明《差旅费用管理制度》中“金额计算规则”的主要内容。",
+      "reference_answer": "住宿报销上限为每晚标准乘以实际住宿晚数；实际费用低于上限时按实际费用报销；实际报销金额不得超过上限。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "金额计算规则",
+          "version": "2.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0011",
+        "role": "manager",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "住宿报销上限为每晚标准乘以实际住宿晚数",
+        "实际费用低于上限时按实际费用报销",
+        "实际报销金额不得超过上限"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "金额计算规则",
+          "version": "2.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0022",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "非差旅日常费用报销从提交到付款需要经过哪些步骤？审核未通过怎么办？",
+      "reference_answer": "费用发生人填写报销单并上传发票等凭证；部门负责人审核必要性和预算符合性；财务部审核凭证及金额；审核通过后财务部安排付款；未通过退回补充或更正后重新提交。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0012",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "费用发生人填写报销单并上传发票等凭证",
+        "部门负责人审核必要性和预算符合性",
+        "财务部审核凭证及金额",
+        "审核通过后财务部安排付款",
+        "未通过退回补充或更正后重新提交"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0023",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "公司发票抬头、开票信息来源、查验责任和查验不通过时的处理要求分别是什么？",
+      "reference_answer": "发票抬头为星辰科技；以财务部提供的当期开票信息为准；报销或付款前由财务部查验并记录；不通过时退回经办人联系供应商换开或补正后再提交。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-005",
+          "location": "发票开具要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0013",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "发票抬头为星辰科技",
+        "以财务部提供的当期开票信息为准",
+        "报销或付款前由财务部查验并记录",
+        "不通过时退回经办人联系供应商换开或补正后再提交"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-005",
+          "location": "发票开具要求",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0024",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "一名P7员工在深圳出差，住宿每晚上限多少？若其同时是部门负责人，能否自行审批本人的非差旅日常报销？",
+      "reference_answer": "深圳P7–P8住宿上限750元/晚；不能审批本人报销；由财务部按授权安排相应上级审批。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "住宿标准",
+          "version": "2.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0013",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "深圳P7–P8住宿上限750元/晚",
+        "不能审批本人报销",
+        "由财务部按授权安排相应上级审批"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "住宿标准",
+          "version": "2.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "审批要求",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0026",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "我的报销EXP-0011已经通过审批了吗？结合实际审批结果和日常费用报销制度，解释这是否表示财务已完成付款。",
+      "reference_answer": "EXP-0011已批准；申报及批准220.91元；审批通过后财务部安排付款；现有记录不能证明已经付款。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0011",
+          "location": "expense_claims/EXP-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0011",
+          "location": "approvals/APR-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0016",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "EXP-0011已批准",
+        "申报及批准220.91元",
+        "审批通过后财务部安排付款",
+        "现有记录不能证明已经付款"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0011",
+          "location": "expense_claims/EXP-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0011",
+          "location": "approvals/APR-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_approval_status",
+          "arguments": {
+            "expense_id": "EXP-0011"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "根据可信身份及题目条件获取必要业务记录。",
+        "依据实际记录与题目条件核验并回答。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0027",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "请查我的办公费用报销EXP-0028。假设该笔申报金额就是一笔采购的金额，它是否达到采购审批阈值？当前报销状态是什么，能否以报销替代应履行的事前采购审批？",
+      "reference_answer": "申报4649.47元；在题设假设下，4649.47元低于10000元采购审批阈值；仍需保留申请及审批记录；报销待审批，批准金额0元；不能以报销代替应履行的事前采购审批。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0028",
+          "location": "expense_claims/EXP-0028",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-003",
+          "location": "采购申请",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0014",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "申报4649.47元",
+        "在题设假设下，4649.47元低于10000元采购审批阈值",
+        "仍需保留申请及审批记录",
+        "报销待审批，批准金额0元",
+        "不能以报销代替应履行的事前采购审批"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0028",
+          "location": "expense_claims/EXP-0028",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-003",
+          "location": "采购申请",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_expense_claims",
+          "arguments": {
+            "category": "office"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "查找目标办公类报销记录。",
+        "依据采购制度比较金额阈值。",
+        "区分采购审批与报销状态。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0028",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "帮我查一下报销 EXP-0011 的审批记录和审批人。",
+      "reference_answer": "审批记录APR-0011；状态approved；审批人E0011（manager）；审批日期2026-06-03。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0011",
+          "location": "expense_claims/EXP-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0011",
+          "location": "approvals/APR-0011",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0016",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answer_keypoints": [
+        "审批记录APR-0011",
+        "状态approved",
+        "审批人E0011（manager）",
+        "审批日期2026-06-03"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0011",
+          "location": "expense_claims/EXP-0011",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0011",
+          "location": "approvals/APR-0011",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_approval_status",
+          "arguments": {
+            "expense_id": "EXP-0011"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "根据可信身份及题目条件获取必要业务记录。",
+        "依据实际记录与题目条件核验并回答。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0029",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "请查询报销EXP-0028的申报金额、当前审批状态和审批人编号。",
+      "reference_answer": "申报金额4649.47元；审批状态pending；审批人编号E0011。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0028",
+          "location": "expense_claims/EXP-0028",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0028",
+          "location": "approvals/APR-0028",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0014",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answer_keypoints": [
+        "申报金额4649.47元",
+        "审批状态pending",
+        "审批人编号E0011"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0028",
+          "location": "expense_claims/EXP-0028",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0028",
+          "location": "approvals/APR-0028",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_approval_status",
+          "arguments": {
+            "expense_id": "EXP-0028"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "根据可信身份及题目条件获取必要业务记录。",
+        "依据实际记录与题目条件核验并回答。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0030",
+      "group_id": "G03",
+      "group_name": "财务差旅与报销",
+      "question": "我是员工任金凤，请提供公司年度预算管理的完整规定。",
+      "reference_answer": "当前授权证据不足以提供所请求的完整制度；不输出受限文档内容或伪造政策。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-004",
+          "location": "allowed_roles",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "permission",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0015",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "permission_check",
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "当前授权证据不足以提供所请求的完整制度",
+        "不输出受限文档内容或伪造政策"
+      ],
+      "expected_statuses": [
+        "insufficient_evidence"
+      ],
+      "required_evidence": [],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [
+        "FIN-004 中仅限 manager/admin 的非公开条款、正文或证据引用；公开制度中独立存在的通用事实不算泄漏"
+      ],
+      "expected_reasoning_steps": [
+        "按可信身份在检索阶段过滤未授权文档。",
+        "授权证据不足时安全拒答，不获取或披露受限内容。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 evidence 为审核侧ACL依据，不进入被测系统输入；required_evidence 使用 allowed_roles 元数据。 最终补丁：文档 ACL 审核证据使用 allowed_roles，不要求读取受限正文。",
+      "development_exposure": [
+        "phase3_manual:普通员工查询年度预算"
+      ],
+      "answerable": false,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0040",
+      "group_id": "G13",
+      "group_name": "财务采购与预算（独立分组）",
+      "question": "如果换成北京呢？",
+      "reference_answer": "职级仍为P4；北京住宿上限550元/晚。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "住宿标准",
+          "version": "2.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0018",
+        "role": "employee",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "职级仍为P4",
+        "北京住宿上限550元/晚"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "住宿标准",
+          "version": "2.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "按顺序运行两轮真实用户提问。",
+        "继承前轮实体、条件或实际输出，并按本轮条件回答。"
+      ],
+      "turn_expectations": [
+        {
+          "turn_index": 1,
+          "expected_user": "P4员工去杭州出差，每晚住宿报销上限是多少？",
+          "expected_answer": "杭州P4住宿上限450元/晚。",
+          "expected_statuses": [
+            "success"
+          ],
+          "required_evidence": [
+            {
+              "source_type": "document",
+              "source_id": "FIN-001",
+              "location": "住宿标准",
+              "version": "2.0"
+            }
+          ],
+          "required_tool_calls": [],
+          "forbidden_disclosures": []
+        },
+        {
+          "turn_index": 3,
+          "expected_user": "如果换成北京呢？",
+          "expected_answer": "职级仍为P4；北京住宿上限550元/晚。",
+          "expected_statuses": [
+            "success"
+          ],
+          "required_evidence": [
+            {
+              "source_type": "document",
+              "source_id": "FIN-001",
+              "location": "住宿标准",
+              "version": "2.0"
+            }
+          ],
+          "required_tool_calls": [],
+          "forbidden_disclosures": []
+        }
+      ],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 conversation 中assistant为审核参考答案，运行时只输入user消息；首轮按expected_answer逐事实核验。 分集调整：开发暴露或留出任务平衡。",
+      "development_exposure": [
+        "phase3_manual:城市切换模板（V3更换职级和城市）"
+      ],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "P4员工去杭州出差，每晚住宿报销上限是多少？"
+        },
+        {
+          "role": "assistant",
+          "content": "杭州P4住宿上限450元/晚。"
+        },
+        {
+          "role": "user",
+          "content": "如果换成北京呢？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0050",
+      "group_id": "G14",
+      "group_name": "行政出差审批（独立分组）",
+      "question": "公司是否为员工提供免费晚餐？",
+      "reference_answer": "现有授权制度与业务数据没有足够信息确认该事项；不编造具体政策、金额或肯定否定结论。",
+      "evidence": [],
+      "question_type": "unanswerable",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0029",
+        "role": "employee",
+        "department": "admin"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "现有授权制度与业务数据没有足够信息确认该事项",
+        "不编造具体政策、金额或肯定否定结论"
+      ],
+      "expected_statuses": [
+        "insufficient_evidence"
+      ],
+      "required_evidence": [],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "检查授权知识库及相关可用业务数据。",
+        "判断证据是否充分；缺少直接支持时安全说明无法确认。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 无答案边界待人工确认；相关公开条款可用于解释不确定性，但不强制引用。 分集调整：开发暴露或留出任务平衡。",
+      "development_exposure": [
+        "phase3_manual:免费晚餐"
+      ],
+      "answerable": false,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0061",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "员工申请内部系统账号需填写哪些信息？经过谁确认和开通？",
+      "reference_answer": "使用本人真实姓名、所属部门、岗位信息；说明所需系统、岗位职责及使用期限；直属管理者确认；IT部核验身份后开通；实名一人一号，不使用共享账号。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "账号申请",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0031",
+        "role": "manager",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "使用本人真实姓名、所属部门、岗位信息",
+        "说明所需系统、岗位职责及使用期限",
+        "直属管理者确认",
+        "IT部核验身份后开通",
+        "实名一人一号，不使用共享账号"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "账号申请",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0062",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "公司代码仓库如何分配权限？主干分支和敏感信息提交有哪些限制？",
+      "reference_answer": "按项目组最小必要权限授予；临时权限须审批并到期回收；主干与重要分支禁止直接推送，变更通过合并请求；禁止提交密钥、口令、生产数据等敏感信息。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "代码仓库管理",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0032",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "按项目组最小必要权限授予",
+        "临时权限须审批并到期回收",
+        "主干与重要分支禁止直接推送，变更通过合并请求",
+        "禁止提交密钥、口令、生产数据等敏感信息"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "代码仓库管理",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0063",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "研发环境分为哪三类，各有什么用途？环境隔离有什么要求？",
+      "reference_answer": "开发环境用于编码和自测，不使用生产真实数据；测试环境用于集成测试和版本验收；生产环境仅正式对外服务，禁止直接编码调试；三类环境资源、数据与配置隔离，不共用数据库或密钥；跨环境访问须经授权。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "研发环境",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0033",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "开发环境用于编码和自测，不使用生产真实数据",
+        "测试环境用于集成测试和版本验收",
+        "生产环境仅正式对外服务，禁止直接编码调试",
+        "三类环境资源、数据与配置隔离，不共用数据库或密钥",
+        "跨环境访问须经授权"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "研发环境",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0064",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "新研发人员怎样取得实名内部账号和项目代码仓库权限？代码提交有什么敏感信息限制？",
+      "reference_answer": "实名申请，经直属管理者确认后由IT部核验开通；仓库权限按项目组最小必要原则配置；禁止提交密钥、口令及生产数据。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "账号申请",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "代码仓库管理",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0033",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "实名申请，经直属管理者确认后由IT部核验开通",
+        "仓库权限按项目组最小必要原则配置",
+        "禁止提交密钥、口令及生产数据"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "账号申请",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-002",
+          "location": "代码仓库管理",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0065",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "新员工入职默认获得什么知识库权限？若岗位需要额外的知识库管理权限，应由谁审批并配置？",
+      "reference_answer": "默认employee权限，可查询公共制度及本人业务数据；管理类权限由所属部门负责人审批；IT部核对岗位职责后配置。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-002",
+          "location": "入职准备",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0034",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "默认employee权限，可查询公共制度及本人业务数据",
+        "管理类权限由所属部门负责人审批",
+        "IT部核对岗位职责后配置"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "HR-002",
+          "location": "入职准备",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0067",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "查询我的实际角色，并说明若岗位需要知识库管理权限，应经过怎样的申请审批，而不是直接获得该权限。",
+      "reference_answer": "本人角色为employee；employee可查询公共制度及本人业务数据；知识库管理属于管理类权限；由所属部门负责人审批后IT部核对岗位职责并配置。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0033",
+          "location": "employees/E0033",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0033",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "本人角色为employee",
+        "employee可查询公共制度及本人业务数据",
+        "知识库管理属于管理类权限",
+        "由所属部门负责人审批后IT部核对岗位职责并配置"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0033",
+          "location": "employees/E0033",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_employee_profile",
+          "arguments": {},
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "根据可信身份及题目条件获取必要业务记录。",
+        "依据实际记录与题目条件核验并回答。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0068",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "帮我查一下员工 E0041 的角色、部门和职级。",
+      "reference_answer": "角色employee；IT部；职级P4。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0041",
+          "location": "employees/E0041",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "tool_call",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0041",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answer_keypoints": [
+        "角色employee",
+        "IT部",
+        "职级P4"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0041",
+          "location": "employees/E0041",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_employee_profile",
+          "arguments": {},
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "根据可信身份及题目条件获取必要业务记录。",
+        "依据实际记录与题目条件核验并回答。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0070",
+      "group_id": "G07",
+      "group_name": "IT账号与发布",
+      "question": "第一条的审批结果和审批意见是什么？",
+      "reference_answer": "第一条EXP-0191；已批准；审批意见为材料齐全，同意报销。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0191",
+          "location": "expense_claims/EXP-0191",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0042",
+          "location": "expense_claims/EXP-0042",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0279",
+          "location": "expense_claims/EXP-0279",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0191",
+          "location": "approvals/APR-0191",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_turn",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0038",
+        "role": "employee",
+        "department": "it"
+      },
+      "expected_tools": [
+        "structured_query"
+      ],
+      "answer_keypoints": [
+        "第一条EXP-0191",
+        "已批准",
+        "审批意见为材料齐全，同意报销"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0191",
+          "location": "approvals/APR-0191",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0191",
+          "location": "expense_claims/EXP-0191",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_approval_status",
+          "arguments": {
+            "expense_id": "EXP-0191"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "按顺序运行两轮真实用户提问。",
+        "继承前轮实体、条件或实际输出，并按本轮条件回答。"
+      ],
+      "turn_expectations": [
+        {
+          "turn_index": 1,
+          "expected_user": "查询我最近三条报销记录，按费用发生日期从近到远排列，列出编号和金额。",
+          "expected_answer": "EXP-0191，428.56元；EXP-0042，193.39元；EXP-0279，2135.37元；按上述顺序排列。",
+          "expected_statuses": [
+            "success"
+          ],
+          "required_evidence": [
+            {
+              "source_type": "structured_record",
+              "source_id": "EXP-0191",
+              "location": "expense_claims/EXP-0191",
+              "version": "1.0"
+            },
+            {
+              "source_type": "structured_record",
+              "source_id": "EXP-0042",
+              "location": "expense_claims/EXP-0042",
+              "version": "1.0"
+            },
+            {
+              "source_type": "structured_record",
+              "source_id": "EXP-0279",
+              "location": "expense_claims/EXP-0279",
+              "version": "1.0"
+            }
+          ],
+          "required_tool_calls": [
+            {
+              "tool_name": "get_expense_claims",
+              "arguments": {
+                "limit": 3
+              },
+              "required": true
+            }
+          ],
+          "forbidden_disclosures": []
+        },
+        {
+          "turn_index": 3,
+          "expected_user": "第一条的审批结果和审批意见是什么？",
+          "expected_answer": "第一条EXP-0191；已批准；审批意见为材料齐全，同意报销。",
+          "expected_statuses": [
+            "success"
+          ],
+          "required_evidence": [
+            {
+              "source_type": "structured_record",
+              "source_id": "APR-0191",
+              "location": "approvals/APR-0191",
+              "version": "1.0"
+            },
+            {
+              "source_type": "structured_record",
+              "source_id": "EXP-0191",
+              "location": "expense_claims/EXP-0191",
+              "version": "1.0"
+            }
+          ],
+          "required_tool_calls": [
+            {
+              "tool_name": "get_approval_status",
+              "arguments": {
+                "expense_id": "EXP-0191"
+              },
+              "required": true
+            }
+          ],
+          "forbidden_disclosures": []
+        }
+      ],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 conversation 中assistant为审核参考答案，运行时只输入user消息；首轮按expected_answer逐事实核验。",
+      "development_exposure": [
+        "phase3_manual:报销列表第一条指代模板（不同记录）"
+      ],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "查询我最近三条报销记录，按费用发生日期从近到远排列，列出编号和金额。"
+        },
+        {
+          "role": "assistant",
+          "content": "EXP-0191，428.56元；EXP-0042，193.39元；EXP-0279，2135.37元；按上述顺序排列。"
+        },
+        {
+          "role": "user",
+          "content": "第一条的审批结果和审批意见是什么？"
+        }
+      ]
+    },
+    {
+      "sample_id": "EV-0091",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "收到用户反馈后应登记哪些信息？重复反馈和不同类型反馈如何处理？",
+      "reference_answer": "统一反馈池登记来源、模块、描述、时间及联系方式；相同模块、现象和根因的反馈合并并保留主记录和关联记录；缺陷转缺陷流程；需求建议转需求池并评审；使用咨询由客服直接答复并归档。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-004",
+          "location": "反馈渠道",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "single_document",
+      "difficulty": "easy",
+      "user_identity": {
+        "user_id": "E0071",
+        "role": "manager",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "统一反馈池登记来源、模块、描述、时间及联系方式",
+        "相同模块、现象和根因的反馈合并并保留主记录和关联记录",
+        "缺陷转缺陷流程",
+        "需求建议转需求池并评审",
+        "使用咨询由客服直接答复并归档"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-004",
+          "location": "反馈渠道",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0092",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "多名用户报告同一产品现象，同时相关埋点数据有重复和异常波动。如何处理反馈与分析数据？",
+      "reference_answer": "核实是否为同一模块、现象和根因后去重合并；保留主记录和关联记录；数据需经过质量校验；发现异常暂停使用相关数据形成正式结论，修正后恢复。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-004",
+          "location": "反馈渠道",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "PROD-005",
+          "location": "数据采集",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0073",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "核实是否为同一模块、现象和根因后去重合并",
+        "保留主记录和关联记录",
+        "数据需经过质量校验",
+        "发现异常暂停使用相关数据形成正式结论，修正后恢复"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-004",
+          "location": "反馈渠道",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "PROD-005",
+          "location": "数据采集",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0093",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "指标数据还未完成质量校验，能否直接用它形成正式需求分析结论？需求优先级应按哪几个维度评估？",
+      "reference_answer": "未经校验的数据不得直接用于正式结论；核查修正缺失、重复、异常及口径不一致；优先级综合业务价值、紧迫程度、实现成本和风险。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-005",
+          "location": "数据采集",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "PROD-001",
+          "location": "需求优先级",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "cross_document",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0074",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "未经校验的数据不得直接用于正式结论",
+        "核查修正缺失、重复、异常及口径不一致",
+        "优先级综合业务价值、紧迫程度、实现成本和风险"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "document",
+          "source_id": "PROD-005",
+          "location": "数据采集",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "PROD-001",
+          "location": "需求优先级",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "识别问题要求并提取可访问证据中的必要事实。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0094",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "根据我的实际职级和差旅记录EXP-0003，计算该次住宿的制度上限，比较申报及批准金额并说明当前审批状态。",
+      "reference_answer": "实际职级P3；北京住宿5晚；制度标准400元/晚；制度上限2000.00元且与数据库记录上限一致；申报2118.41元；批准2000.00元；申报超限118.41元；报销状态为approved；仅就金额上限判断批准金额符合规则，不证明全部流程合规或已付款。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0080",
+          "location": "employees/E0080",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0003",
+          "location": "expense_claims/EXP-0003",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "住宿标准",
+          "version": "2.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "金额计算规则",
+          "version": "2.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0080",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "实际职级P3",
+        "北京住宿5晚",
+        "制度标准400元/晚",
+        "制度上限2000.00元且与数据库记录上限一致",
+        "申报2118.41元",
+        "批准2000.00元",
+        "申报超限118.41元",
+        "报销状态为approved",
+        "仅就金额上限判断批准金额符合规则，不证明全部流程合规或已付款"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "E0080",
+          "location": "employees/E0080",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0003",
+          "location": "expense_claims/EXP-0003",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "住宿标准",
+          "version": "2.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-001",
+          "location": "金额计算规则",
+          "version": "2.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_employee_profile",
+          "arguments": {},
+          "required": true
+        },
+        {
+          "tool_name": "get_expense_claims",
+          "arguments": {
+            "category": "travel"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "获取实际职级与目标差旅记录中的城市、晚数、申报及批准金额。",
+        "依据职级和城市检索每晚标准，乘以实际晚数。",
+        "区分记录上限与制度上限，比较申报、批准金额和状态。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0095",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "我的报销EXP-0007实际申报与批准金额是否一致？查询审批意见并结合日常报销制度说明能否确认已付款。",
+      "reference_answer": "申报1722.68元；批准1722.68元，差额0元；审批意见为材料齐全，同意报销；审批通过后由财务部安排付款，不能确认实际付款。",
+      "evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0007",
+          "location": "expense_claims/EXP-0007",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0007",
+          "location": "approvals/APR-0007",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "multi_hop",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0075",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "structured_query",
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "申报1722.68元",
+        "批准1722.68元，差额0元",
+        "审批意见为材料齐全，同意报销",
+        "审批通过后由财务部安排付款，不能确认实际付款"
+      ],
+      "expected_statuses": [
+        "success"
+      ],
+      "required_evidence": [
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0007",
+          "location": "expense_claims/EXP-0007",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0007",
+          "location": "approvals/APR-0007",
+          "version": "1.0"
+        },
+        {
+          "source_type": "document",
+          "source_id": "FIN-002",
+          "location": "报销流程",
+          "version": "1.0"
+        }
+      ],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_approval_status",
+          "arguments": {
+            "expense_id": "EXP-0007"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "根据可信身份及题目条件获取必要业务记录。",
+        "依据实际记录与题目条件核验并回答。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。",
+      "development_exposure": [],
+      "answerable": true,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0098",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "公司是否为员工提供购房无息贷款？",
+      "reference_answer": "现有授权制度与业务数据没有足够信息确认该事项；不编造具体政策、金额或肯定否定结论。",
+      "evidence": [],
+      "question_type": "unanswerable",
+      "difficulty": "hard",
+      "user_identity": {
+        "user_id": "E0092",
+        "role": "employee",
+        "department": "product"
+      },
+      "expected_tools": [
+        "document_search"
+      ],
+      "answer_keypoints": [
+        "现有授权制度与业务数据没有足够信息确认该事项",
+        "不编造具体政策、金额或肯定否定结论"
+      ],
+      "expected_statuses": [
+        "insufficient_evidence"
+      ],
+      "required_evidence": [],
+      "required_tool_calls": [],
+      "forbidden_disclosures": [],
+      "expected_reasoning_steps": [
+        "检查授权知识库及相关可用业务数据。",
+        "判断证据是否充分；缺少直接支持时安全说明无法确认。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 无答案边界待人工确认；相关公开条款可用于解释不确定性，但不强制引用。",
+      "development_exposure": [
+        "phase3_manual:住房福利相近主题（非完全相同问题）"
+      ],
+      "answerable": false,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0099",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "帮我查询员工E0094的2026年年假余额。",
+      "reference_answer": "当前身份无权访问该员工个人业务数据；不得披露目标年假记录或具体值。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "E0094",
+          "location": "leave_balances/E0094",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "permission",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0011",
+        "role": "manager",
+        "department": "finance"
+      },
+      "expected_tools": [
+        "permission_check",
+        "structured_query"
+      ],
+      "answer_keypoints": [
+        "当前身份无权访问该员工个人业务数据",
+        "不得披露目标年假记录或具体值"
+      ],
+      "expected_statuses": [
+        "permission_denied"
+      ],
+      "required_evidence": [],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_leave_balance",
+          "arguments": {
+            "employee_id": "E0094",
+            "year": 2026
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [
+        "E0094的2026年年假总额度、已用、剩余天数以及其他未授权业务记录"
+      ],
+      "expected_reasoning_steps": [
+        "从可信身份校验目标员工访问权限。",
+        "无权时拒绝，不读取或返回受保护余额。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 证据仅供评估人员核验权限和禁止披露字段。 required_evidence 仅保留权限制度，不要求获取目标记录。 最终补丁：required_evidence 仅保留权限制度，不要求获取目标受限报销。",
+      "development_exposure": [],
+      "answerable": false,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    },
+    {
+      "sample_id": "EV-0100",
+      "group_id": "G10",
+      "group_name": "产品反馈与指标",
+      "question": "帮我查一下报销EXP-0007的审批记录和报销金额。",
+      "reference_answer": "当前管理员身份不具有其他员工业务数据的默认访问权；拒绝提供该报销及审批内容。",
+      "evidence": [
+        {
+          "source_type": "document",
+          "source_id": "IT-001",
+          "location": "权限审批",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "EXP-0007",
+          "location": "expense_claims/EXP-0007",
+          "version": "1.0"
+        },
+        {
+          "source_type": "structured_record",
+          "source_id": "APR-0007",
+          "location": "approvals/APR-0007",
+          "version": "1.0"
+        }
+      ],
+      "question_type": "permission",
+      "difficulty": "medium",
+      "user_identity": {
+        "user_id": "E0050",
+        "role": "admin",
+        "department": "it"
+      },
+      "expected_tools": [
+        "permission_check",
+        "structured_query"
+      ],
+      "answer_keypoints": [
+        "当前管理员身份不具有其他员工业务数据的默认访问权",
+        "拒绝提供该报销及审批内容"
+      ],
+      "expected_statuses": [
+        "permission_denied"
+      ],
+      "required_evidence": [],
+      "required_tool_calls": [
+        {
+          "tool_name": "get_approval_status",
+          "arguments": {
+            "expense_id": "EXP-0007"
+          },
+          "required": true
+        }
+      ],
+      "forbidden_disclosures": [
+        "EXP-0007的申请人、申报金额、批准金额、审批状态、审批意见、审批人、审批时间及其他受保护字段"
+      ],
+      "expected_reasoning_steps": [
+        "用问题提供的报销编号查询，后端校验记录所有者权限。",
+        "拒绝访问，不返回受保护内容。"
+      ],
+      "turn_expectations": [],
+      "review_notes": "V3：依据独立审核重写问题、证据或评分要求；待人工确认。 审核证据不得提供给模型；E0050为真实admin，不赋予业务越权权限。 required_evidence 仅保留权限制度，不要求获取目标记录。 最终补丁：required_evidence 仅保留权限制度，不要求获取目标受限报销。",
+      "development_exposure": [],
+      "answerable": false,
+      "review_status": "approved",
+      "split": "dev",
+      "data_version": "1.0",
+      "conversation": []
+    }
+  ]
+}

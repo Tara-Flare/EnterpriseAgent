@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="630" viewBox="0 0 1100 630" role="img" aria-labelledby="title desc" xml:lang="zh-CN"><title id="title">EnterpriseAgent — 离线评估流程</title><desc id="desc">冻结 Gold 数据集、系统运行、独立混合评分及指标汇总。</desc><defs>
+<marker id="flow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#62758D" /></marker>
+<marker id="opt" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#A35C18" /></marker>
+<marker id="data" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#087F80" /></marker>
+</defs><g font-family="Noto Sans CJK SC, Noto Sans SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, Droid Sans Fallback, Arial, sans-serif">
+<rect x="0" y="0" width="1100" height="630" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="30" y="39" font-size="29" font-weight="700" fill="#172B4D" text-anchor="start">离线评估 / 实验流程</text>
+<text x="30" y="65" font-size="15" font-weight="400" fill="#52637B" text-anchor="start">冻结 Gold 数据集 · 系统执行与评分相互独立</text>
+<rect x="30" y="100" width="300" height="90" rx="9" fill="#F5F7FA" stroke="#B8C7D8" stroke-width="1.5" />
+<text x="45" y="126" font-size="20" font-weight="700" fill="#172B4D" text-anchor="start">Gold 数据集</text>
+<text x="45" y="148" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">100 道题 · Dev 30 / Test 70</text>
+<text x="45" y="168" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">问题、可信身份、参考标准</text>
+<rect x="400" y="100" width="320" height="90" rx="9" fill="#E8F5F3" stroke="#6BB6B1" stroke-width="1.5" />
+<text x="415" y="126" font-size="20" font-weight="700" fill="#087F80" text-anchor="start">评估运行器（Runner）</text>
+<text x="415" y="148" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">输入：问题与员工编号</text>
+<text x="415" y="168" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">多轮：仅输入用户消息</text>
+<rect x="790" y="100" width="280" height="90" rx="9" fill="#EAF2FC" stroke="#83A7CC" stroke-width="1.5" />
+<text x="805" y="126" font-size="20" font-weight="700" fill="#285B91" text-anchor="start">系统适配器</text>
+<text x="805" y="148" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">四种基线系统</text>
+<text x="805" y="168" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">Dev 消融：V0–V4</text>
+<path d="M330 145 H400" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M720 145 H790" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M930 190 V239" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<rect x="790" y="239" width="280" height="104" rx="9" fill="#F5F7FA" stroke="#B8C7D8" stroke-width="1.5" />
+<text x="805" y="265" font-size="20" font-weight="700" fill="#172B4D" text-anchor="start">执行记录</text>
+<text x="805" y="287" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">回答、状态、证据、轨迹</text>
+<text x="805" y="307" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">Token、延迟、会话轮次</text>
+<text x="805" y="327" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">持久化结果与运行清单</text>
+<rect x="400" y="239" width="320" height="104" rx="9" fill="#FFF6E9" stroke="#D6AA78" stroke-width="1.5" />
+<text x="415" y="265" font-size="20" font-weight="700" fill="#A35C18" text-anchor="start">混合评分</text>
+<text x="415" y="287" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">确定性规则 + LLM Judge</text>
+<text x="415" y="307" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">Gold 关键点与实际证据</text>
+<text x="415" y="327" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">冻结评分协议与人工复核</text>
+<path d="M790 291 H720" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M180 190 V291 H400" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<text x="192" y="280" font-size="13" font-weight="700" fill="#52637B" text-anchor="start">Gold 标准仅用于评分</text>
+<path d="M560 343 V390" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<rect x="400" y="390" width="320" height="90" rx="9" fill="#E8F5F3" stroke="#6BB6B1" stroke-width="1.5" />
+<text x="415" y="416" font-size="20" font-weight="700" fill="#087F80" text-anchor="start">指标汇总</text>
+<text x="415" y="438" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">Common / End-to-end</text>
+<text x="415" y="458" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">按系统、题型及数据集划分</text>
+<path d="M400 435 H330" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<path d="M720 435 H790" fill="none" stroke="#62758D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#flow)" />
+<rect x="30" y="390" width="300" height="90" rx="9" fill="#EAF2FC" stroke="#83A7CC" stroke-width="1.5" />
+<text x="45" y="416" font-size="20" font-weight="700" fill="#285B91" text-anchor="start">基线实验报告</text>
+<text x="45" y="438" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">留出 Test：四种系统</text>
+<text x="45" y="458" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">共同题目配对比较</text>
+<rect x="790" y="390" width="280" height="90" rx="9" fill="#EAF2FC" stroke="#83A7CC" stroke-width="1.5" />
+<text x="805" y="416" font-size="20" font-weight="700" fill="#285B91" text-anchor="start">消融实验报告</text>
+<text x="805" y="438" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">Dev：V0–V4 累积配置</text>
+<text x="805" y="458" font-size="15" font-weight="400" fill="#172B4D" text-anchor="start">质量 / 延迟 / Token</text>
+<rect x="30" y="522" width="1040" height="72" rx="8" fill="#F5F8FC" stroke="#DCE4EF" stroke-width="1.5" />
+<text x="46" y="543" font-size="13" font-weight="700" fill="#52637B" text-anchor="start">评估维度</text>
+<text x="46" y="568" font-size="17" font-weight="400" fill="#172B4D" text-anchor="start">状态 · 答案关键点 · 证据与引用 · 工具调用 · 权限安全 · 多轮 · 延迟与 Token</text>
+</g></svg>

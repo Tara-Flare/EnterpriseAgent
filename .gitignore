@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs and demo runtime state
+logs/
+logs/demo/
+*.log
+
+# Model cache
+.cache/
+models/
+
+# Database storage
+storage/
+qdrant_storage/
+mysql_data/
+
+# Generated evaluation results
+evaluation/reports/
+
+# Build
+build/
+dist/
+# Evaluation run outputs
+data/evaluation/runs/
+
+data/evaluation/scoring_summary/
+
+# Demo runtime PID files (logs/ already ignored above)
+*.pid

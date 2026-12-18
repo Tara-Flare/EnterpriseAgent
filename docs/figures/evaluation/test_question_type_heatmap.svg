@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490.0" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#222">Formal Test: Strict Task Success Rate by Question Type</text>
+<text x="490.0" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555">Planned denominator; * groups with 0 completed tasks (not_applicable) still have planned rate 0</text>
+<text x="205.0" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#222">单文档</text>
+<text x="205.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666">single_document</text>
+<text x="315.0" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#222">跨文档</text>
+<text x="315.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666">cross_document</text>
+<text x="425.0" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#222">多跳</text>
+<text x="425.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666">multi_hop</text>
+<text x="535.0" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#222">工具调用</text>
+<text x="535.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666">tool_call</text>
+<text x="645.0" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#222">多轮</text>
+<text x="645.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666">multi_turn</text>
+<text x="755.0" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#222">权限</text>
+<text x="755.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666">permission</text>
+<text x="865.0" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#222">无答案</text>
+<text x="865.0" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666">unanswerable</text>
+<text x="138" y="131.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">Naive RAG</text>
+<rect x="150" y="100" width="108" height="52" fill="#7fbf4c" stroke="#ffffff"/>
+<text x="204.0" y="125.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">88.9%</text>
+<text x="204.0" y="141.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">18/18 completed</text>
+<rect x="260" y="100" width="108" height="52" fill="#c2d55a" stroke="#ffffff"/>
+<text x="314.0" y="125.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">66.7%</text>
+<text x="314.0" y="141.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">15/15 completed</text>
+<rect x="370" y="100" width="108" height="52" fill="#f46e50" stroke="#ffffff"/>
+<text x="424.0" y="125.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">0.0%</text>
+<text x="424.0" y="141.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">14/14 completed</text>
+<rect x="480" y="100" width="108" height="52" fill="#f46e50" stroke="#ffffff"/>
+<text x="534.0" y="125.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">0.0%*</text>
+<text x="534.0" y="141.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">0/11 completed</text>
+<rect x="590" y="100" width="108" height="52" fill="#f46e50" stroke="#ffffff"/>
+<text x="644.0" y="125.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">0.0%*</text>
+<text x="644.0" y="141.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">0/7 completed</text>
+<rect x="700" y="100" width="108" height="52" fill="#f4e664" stroke="#ffffff"/>
+<text x="754.0" y="125.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">50.0%</text>
+<text x="754.0" y="141.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">1/2 completed</text>
+<rect x="810" y="100" width="108" height="52" fill="#5eb446" stroke="#ffffff"/>
+<text x="864.0" y="125.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">100.0%</text>
+<text x="864.0" y="141.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">3/3 completed</text>
+<text x="138" y="185.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">Advanced RAG</text>
+<rect x="150" y="154" width="108" height="52" fill="#7fbf4c" stroke="#ffffff"/>
+<text x="204.0" y="179.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">88.9%</text>
+<text x="204.0" y="195.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">18/18 completed</text>
+<rect x="260" y="154" width="108" height="52" fill="#eae262" stroke="#ffffff"/>
+<text x="314.0" y="179.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">53.3%</text>
+<text x="314.0" y="195.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">15/15 completed</text>
+<rect x="370" y="154" width="108" height="52" fill="#f46e50" stroke="#ffffff"/>
+<text x="424.0" y="179.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">0.0%</text>
+<text x="424.0" y="195.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">14/14 completed</text>
+<rect x="480" y="154" width="108" height="52" fill="#f46e50" stroke="#ffffff"/>
+<text x="534.0" y="179.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">0.0%*</text>
+<text x="534.0" y="195.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">0/11 completed</text>
+<rect x="590" y="154" width="108" height="52" fill="#f46e50" stroke="#ffffff"/>
+<text x="644.0" y="179.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">0.0%*</text>
+<text x="644.0" y="195.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">0/7 completed</text>
+<rect x="700" y="154" width="108" height="52" fill="#f4e664" stroke="#ffffff"/>
+<text x="754.0" y="179.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">50.0%</text>
+<text x="754.0" y="195.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">1/2 completed</text>
+<rect x="810" y="154" width="108" height="52" fill="#c2d55a" stroke="#ffffff"/>
+<text x="864.0" y="179.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">66.7%</text>
+<text x="864.0" y="195.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">3/3 completed</text>
+<text x="138" y="239.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">Single Agent</text>
+<rect x="150" y="208" width="108" height="52" fill="#7fbf4c" stroke="#ffffff"/>
+<text x="204.0" y="233.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">88.9%</text>
+<text x="204.0" y="249.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">18/18 completed</text>
+<rect x="260" y="208" width="108" height="52" fill="#d6dc5e" stroke="#ffffff"/>
+<text x="314.0" y="233.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">60.0%</text>
+<text x="314.0" y="249.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">15/15 completed</text>
+<rect x="370" y="208" width="108" height="52" fill="#f46e50" stroke="#ffffff"/>
+<text x="424.0" y="233.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">0.0%</text>
+<text x="424.0" y="249.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">14/14 completed</text>
+<rect x="480" y="208" width="108" height="52" fill="#5eb446" stroke="#ffffff"/>
+<text x="534.0" y="233.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">100.0%</text>
+<text x="534.0" y="249.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">11/11 completed</text>
+<rect x="590" y="208" width="108" height="52" fill="#f46e50" stroke="#ffffff"/>
+<text x="644.0" y="233.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">0.0%*</text>
+<text x="644.0" y="249.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">0/7 completed</text>
+<rect x="700" y="208" width="108" height="52" fill="#5eb446" stroke="#ffffff"/>
+<text x="754.0" y="233.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">100.0%</text>
+<text x="754.0" y="249.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">2/2 completed</text>
+<rect x="810" y="208" width="108" height="52" fill="#c2d55a" stroke="#ffffff"/>
+<text x="864.0" y="233.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">66.7%</text>
+<text x="864.0" y="249.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">3/3 completed</text>
+<text x="138" y="293.0" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#222">Agentic RAG</text>
+<rect x="150" y="262" width="108" height="52" fill="#7fbf4c" stroke="#ffffff"/>
+<text x="204.0" y="287.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">88.9%</text>
+<text x="204.0" y="303.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">18/18 completed</text>
+<rect x="260" y="262" width="108" height="52" fill="#d6dc5e" stroke="#ffffff"/>
+<text x="314.0" y="287.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">60.0%</text>
+<text x="314.0" y="303.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">15/15 completed</text>
+<rect x="370" y="262" width="108" height="52" fill="#f4e664" stroke="#ffffff"/>
+<text x="424.0" y="287.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">50.0%</text>
+<text x="424.0" y="303.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">14/14 completed</text>
+<rect x="480" y="262" width="108" height="52" fill="#79bd4b" stroke="#ffffff"/>
+<text x="534.0" y="287.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">90.9%</text>
+<text x="534.0" y="303.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">11/11 completed</text>
+<rect x="590" y="262" width="108" height="52" fill="#5eb446" stroke="#ffffff"/>
+<text x="644.0" y="287.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">100.0%</text>
+<text x="644.0" y="303.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">7/7 completed</text>
+<rect x="700" y="262" width="108" height="52" fill="#f4e664" stroke="#ffffff"/>
+<text x="754.0" y="287.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">50.0%</text>
+<text x="754.0" y="303.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">2/2 completed</text>
+<rect x="810" y="262" width="108" height="52" fill="#f4be5d" stroke="#ffffff"/>
+<text x="864.0" y="287.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1b1b1b">33.3%</text>
+<text x="864.0" y="303.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#333">3/3 completed</text>
+<text x="490.0" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">* Tool/多轮在 RAG/Single 上为计划期 not_applicable，计划分母成功率按 0 计；不代表实际执行失败。</text>
+</svg>
