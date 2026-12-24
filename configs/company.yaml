@@ -1,0 +1,151 @@
+# 星辰科技（StarTech）虚拟企业基础配置
+# 本文件是本阶段企业业务规则的唯一事实来源
+
+company:
+  name_zh: 星辰科技
+  name_en: StarTech
+  industry: 人工智能与软件开发
+  employee_count: 100
+  language: zh-CN
+  currency: CNY
+
+departments:
+  - id: hr
+    name: 人事部
+    employee_count: 10
+  - id: finance
+    name: 财务部
+    employee_count: 10
+  - id: admin
+    name: 行政部
+    employee_count: 10
+  - id: it
+    name: IT部
+    employee_count: 40
+  - id: product
+    name: 产品部
+    employee_count: 30
+
+job_level_groups:
+  - id: junior
+    name: 初级员工
+    levels:
+      - P1
+      - P2
+      - P3
+  - id: mid_senior
+    name: 中高级员工
+    levels:
+      - P4
+      - P5
+      - P6
+  - id: expert
+    name: 专家级员工
+    levels:
+      - P7
+      - P8
+
+roles:
+  - employee
+  - manager
+  - admin
+
+permissions:
+  employee:
+    - 查询公共制度
+    - 查询本人业务数据
+  manager:
+    - 查询公共制度
+    - 查询本人业务数据
+    - 查询授权部门数据
+  admin:
+    - 知识库管理
+    - 文档上传
+    - 版本管理
+    - 权限配置
+
+travel:
+  version: "2.0"
+  effective_date: 2026-01-01
+  accommodation_standards:
+    北京:
+      junior: 400
+      mid_senior: 550
+      expert: 800
+    上海:
+      junior: 400
+      mid_senior: 500
+      expert: 800
+    深圳:
+      junior: 350
+      mid_senior: 500
+      expert: 750
+    杭州:
+      junior: 300
+      mid_senior: 450
+      expert: 650
+  approval_flows:
+    junior:
+      - 直属主管
+      - 部门负责人
+    mid_senior:
+      - 直属主管
+      - 部门负责人
+    expert:
+      - 部门负责人
+      - 总经理
+  reimbursement_materials:
+    - 出差审批记录
+    - 住宿发票
+    - 费用明细
+  calculation_rules:
+    - 住宿报销上限等于每晚住宿标准乘以实际住宿晚数。
+    - 实际费用低于报销上限时，按照实际费用报销。
+    - 实际报销金额不得超过住宿报销上限。
+
+attendance:
+  work_start: "09:00"
+  work_end: "18:00"
+  lunch_break_minutes: 60
+  workdays:
+    - 周一
+    - 周二
+    - 周三
+    - 周四
+    - 周五
+
+# 各部门制度的模拟业务参数，供批量文档生成与事实校验使用
+policies:
+  hr:
+    probation_months: 3
+    annual_leave_days: 10
+    performance_cycle: 季度
+    training_hours_per_year: 40
+  finance:
+    reimbursement_deadline_days: 30
+    purchase_approval_threshold_cny: 10000
+    budget_cycle: 年度
+    accepted_invoice_types:
+      - 增值税专用发票
+      - 增值税普通发票
+      - 电子发票
+  admin:
+    office_supply_monthly_limit_cny: 500
+    asset_inventory_cycle: 半年
+    meeting_room_advance_minutes: 30
+    visitor_registration_required: true
+    wellness_allowance_cny: 1000
+    contract_review_days: 2
+  it:
+    password_rotation_days: 90
+    mfa_required: true
+    code_review_required: true
+    backup_frequency: 每日
+    backup_retention_days: 30
+    release_window: 每周四 20:00-22:00
+  product:
+    requirement_review_days: 2
+    release_cycle: 双周
+    gray_release_percent: 10
+    defect_response_hours: 24
+    metric_review_cycle: 每月

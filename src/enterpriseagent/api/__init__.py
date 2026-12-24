@@ -1,0 +1,5 @@
+"""EnterpriseAgent HTTP API。"""
+
+from enterpriseagent.api.app import app, create_app
+
+__all__ = ["app", "create_app"]

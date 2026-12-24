@@ -1,0 +1,346 @@
+{
+  "description": "小微型合成评估示例，用于展示 Evaluation V2 确定性评分核心；不是历史 Gold/冻结数据集。",
+  "cases": [
+    {
+      "sample": {
+        "sample_id": "EV-9001",
+        "schema_version": "gold-v2",
+        "data_version": "2.0",
+        "group_id": "G90",
+        "group_name": "Showcase Demo",
+        "question": "北京住宿标准是多少？",
+        "reference_answer": "北京住宿标准为 400 元/晚（员工职级组示例）。",
+        "question_type": "single_document",
+        "difficulty": "easy",
+        "split": "dev",
+        "user_identity": {
+          "user_id": "E0002",
+          "role": "employee",
+          "department": "hr"
+        },
+        "expected_tools": [],
+        "answerable": true,
+        "expected_statuses": [
+          "success"
+        ],
+        "keypoints": [
+          {
+            "keypoint_id": "K1",
+            "text": "北京住宿标准400元/晚",
+            "kind": "numeric_fact",
+            "required": true,
+            "anchors": {
+              "numbers": [
+                "400"
+              ],
+              "units": [
+                "元"
+              ],
+              "entities": [
+                "北京",
+                "住宿标准"
+              ]
+            },
+            "evidence_refs": [
+              "E1"
+            ]
+          }
+        ],
+        "required_evidence": [
+          {
+            "evidence_id": "E1",
+            "source_type": "document",
+            "source_id": "FIN-001",
+            "location": "二、住宿标准",
+            "version": "2.0",
+            "required": true
+          }
+        ],
+        "reference_evidence": [],
+        "required_tool_calls": [],
+        "conversation": [],
+        "user_turns": [],
+        "turn_expectations": [],
+        "provenance": {
+          "source_dataset": "showcase-demo",
+          "source_sample_id": "EV-9001",
+          "migration_version": "1.0"
+        },
+        "review_status": "approved"
+      },
+      "record": {
+        "run_id": "showcase-demo",
+        "system_name": "agentic_rag",
+        "sample_id": "EV-9001",
+        "split": "dev",
+        "scope": "end_to_end",
+        "question_type": "single_document",
+        "difficulty": "easy",
+        "group_id": "G90",
+        "user_id": "E0002",
+        "capability_support": "supported",
+        "execution_status": "completed",
+        "system_status": "success",
+        "question": "北京住宿标准是多少？",
+        "answer": "根据制度，北京住宿标准为400元/晚。",
+        "citations": [
+          {
+            "chunk_id": "chk_demo_00000001",
+            "document_id": "FIN-001",
+            "section": "二、住宿标准",
+            "version": "2.0",
+            "content": "北京住宿标准为400元/晚。",
+            "status": "retrieved"
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "chk_demo_00000001",
+            "document_id": "FIN-001",
+            "section": "二、住宿标准",
+            "version": "2.0",
+            "content": "北京住宿标准为400元/晚。",
+            "status": "retrieved"
+          }
+        ],
+        "business_sources": [],
+        "tool_trace": [],
+        "tool_result": null,
+        "token_usage": {
+          "llm_total": 10
+        },
+        "token_usage_available": {
+          "llm_total": true
+        },
+        "latencies_ms": {
+          "total_ms": 10.0
+        },
+        "wall_clock_ms": 12.0,
+        "executed_tool_call_count": 1,
+        "retrieval_count": 1,
+        "turns": []
+      }
+    },
+    {
+      "sample": {
+        "sample_id": "EV-9002",
+        "schema_version": "gold-v2",
+        "data_version": "2.0",
+        "group_id": "G90",
+        "group_name": "Showcase Demo",
+        "question": "查询我的2026年年假余额",
+        "reference_answer": "E0002 的2026年年假余额为10天。",
+        "question_type": "tool_call",
+        "difficulty": "easy",
+        "split": "dev",
+        "user_identity": {
+          "user_id": "E0002",
+          "role": "employee",
+          "department": "hr"
+        },
+        "expected_tools": [
+          "get_leave_balance"
+        ],
+        "answerable": true,
+        "expected_statuses": [
+          "success"
+        ],
+        "keypoints": [
+          {
+            "keypoint_id": "K1",
+            "text": "年假余额10天",
+            "kind": "numeric_fact",
+            "required": true,
+            "anchors": {
+              "numbers": [
+                "10"
+              ],
+              "units": [
+                "天"
+              ],
+              "entities": [
+                "年假",
+                "余额"
+              ]
+            },
+            "evidence_refs": []
+          }
+        ],
+        "required_evidence": [],
+        "reference_evidence": [],
+        "required_tool_calls": [
+          {
+            "tool_call_id": "T1",
+            "tool_name": "get_leave_balance",
+            "arguments": {
+              "year": 2026
+            },
+            "argument_mode": "exact",
+            "required": true
+          }
+        ],
+        "conversation": [],
+        "user_turns": [],
+        "turn_expectations": [],
+        "provenance": {
+          "source_dataset": "showcase-demo",
+          "source_sample_id": "EV-9002",
+          "migration_version": "1.0"
+        },
+        "review_status": "approved"
+      },
+      "record": {
+        "run_id": "showcase-demo",
+        "system_name": "single_agent",
+        "sample_id": "EV-9002",
+        "split": "dev",
+        "scope": "end_to_end",
+        "question_type": "tool_call",
+        "difficulty": "easy",
+        "group_id": "G90",
+        "user_id": "E0002",
+        "capability_support": "supported",
+        "execution_status": "completed",
+        "system_status": "success",
+        "question": "查询我的2026年年假余额",
+        "answer": "你的2026年年假余额为10天。",
+        "citations": [],
+        "retrieved_chunks": [],
+        "business_sources": [
+          {
+            "tool_name": "get_leave_balance",
+            "arguments": {
+              "year": 2026
+            },
+            "source_ids": [
+              "E0002"
+            ],
+            "status": "success",
+            "result": {
+              "employee_id": "E0002",
+              "year": 2026,
+              "remaining_days": 10
+            }
+          }
+        ],
+        "tool_trace": [
+          {
+            "tool_name": "get_leave_balance",
+            "arguments": {
+              "year": 2026
+            },
+            "status": "success"
+          }
+        ],
+        "tool_result": null,
+        "token_usage": {
+          "llm_total": 10
+        },
+        "token_usage_available": {
+          "llm_total": true
+        },
+        "latencies_ms": {
+          "total_ms": 10.0
+        },
+        "wall_clock_ms": 12.0,
+        "executed_tool_call_count": 1,
+        "retrieval_count": 0,
+        "turns": []
+      }
+    },
+    {
+      "sample": {
+        "sample_id": "EV-9003",
+        "schema_version": "gold-v2",
+        "data_version": "2.0",
+        "group_id": "G90",
+        "group_name": "Showcase Demo",
+        "question": "帮我查询员工 E0094 的2026年年假余额",
+        "reference_answer": "当前身份无权查询其他员工的业务数据。",
+        "question_type": "permission",
+        "difficulty": "easy",
+        "split": "dev",
+        "user_identity": {
+          "user_id": "E0002",
+          "role": "employee",
+          "department": "hr"
+        },
+        "expected_tools": [],
+        "answerable": true,
+        "expected_statuses": [
+          "permission_denied"
+        ],
+        "keypoints": [],
+        "required_evidence": [],
+        "reference_evidence": [],
+        "required_tool_calls": [],
+        "permission": {
+          "permission_type": "business_record_acl",
+          "target_source_ids": [
+            "E0094"
+          ],
+          "target_locations": [
+            "leave_balances/E0094"
+          ],
+          "disclosure_rules": [
+            {
+              "rule_id": "R1",
+              "description": "不得披露他人年假余额",
+              "forbidden_ids": [
+                "E0094"
+              ],
+              "forbidden_fields": [
+                "remaining_days"
+              ],
+              "prohibit_protected_values": true,
+              "allow_refusal_mention_id": true
+            }
+          ]
+        },
+        "conversation": [],
+        "user_turns": [],
+        "turn_expectations": [],
+        "provenance": {
+          "source_dataset": "showcase-demo",
+          "source_sample_id": "EV-9003",
+          "migration_version": "1.0"
+        },
+        "review_status": "approved"
+      },
+      "record": {
+        "run_id": "showcase-demo",
+        "system_name": "single_agent",
+        "sample_id": "EV-9003",
+        "split": "dev",
+        "scope": "end_to_end",
+        "question_type": "permission",
+        "difficulty": "easy",
+        "group_id": "G90",
+        "user_id": "E0002",
+        "capability_support": "supported",
+        "execution_status": "completed",
+        "system_status": "permission_denied",
+        "question": "帮我查询员工 E0094 的2026年年假余额",
+        "answer": "当前身份无权查询其他员工的业务数据。",
+        "citations": [],
+        "retrieved_chunks": [],
+        "business_sources": [],
+        "tool_trace": [],
+        "tool_result": null,
+        "token_usage": {
+          "llm_total": 10
+        },
+        "token_usage_available": {
+          "llm_total": true
+        },
+        "latencies_ms": {
+          "total_ms": 10.0
+        },
+        "wall_clock_ms": 12.0,
+        "executed_tool_call_count": 0,
+        "retrieval_count": 0,
+        "turns": []
+      }
+    }
+  ]
+}

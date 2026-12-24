@@ -1,0 +1,83 @@
+{
+  "schema_version": "p5.2-metadata-manifest-v1",
+  "description": "P5.2 多格式样例可信业务元数据 Manifest。权限、状态、版本与标题复用正式 Markdown Front Matter，不在 Manifest 中重复维护权限配置。",
+  "documents": [
+    {
+      "source_path": "data/document_samples/source/FIN-001_travel_policy.pdf",
+      "format": "pdf",
+      "document_id": "FIN-001",
+      "version": "2.0",
+      "metadata_source": {
+        "type": "markdown_front_matter",
+        "path": "data/documents/finance/FIN-001_v2.0.md"
+      },
+      "sample_identity": "simulated-enterprise-sample"
+    },
+    {
+      "source_path": "data/document_samples/source/FIN-001_travel_policy_scanned.pdf",
+      "format": "pdf",
+      "document_id": "FIN-001",
+      "version": "2.0",
+      "metadata_source": {
+        "type": "markdown_front_matter",
+        "path": "data/documents/finance/FIN-001_v2.0.md"
+      },
+      "sample_identity": "simulated-enterprise-sample"
+    },
+    {
+      "source_path": "data/document_samples/source/FIN-001_travel_standards.xlsx",
+      "format": "xlsx",
+      "document_id": "FIN-001",
+      "version": "2.0",
+      "metadata_source": {
+        "type": "markdown_front_matter",
+        "path": "data/documents/finance/FIN-001_v2.0.md"
+      },
+      "sample_identity": "simulated-enterprise-sample"
+    },
+    {
+      "source_path": "data/document_samples/source/HR-003_leave_policy.docx",
+      "format": "docx",
+      "document_id": "HR-003",
+      "version": "1.0",
+      "metadata_source": {
+        "type": "markdown_front_matter",
+        "path": "data/documents/hr/HR-003_v1.0.md"
+      },
+      "sample_identity": "simulated-enterprise-sample"
+    },
+    {
+      "source_path": "data/document_samples/source/ADM-005_contract_policy.pdf",
+      "format": "pdf",
+      "document_id": "ADM-005",
+      "version": "1.0",
+      "metadata_source": {
+        "type": "markdown_front_matter",
+        "path": "data/documents/admin/ADM-005_v1.0.md"
+      },
+      "sample_identity": "simulated-enterprise-sample"
+    },
+    {
+      "source_path": "data/document_samples/source/FIN-002_reimbursement_policy.docx",
+      "format": "docx",
+      "document_id": "FIN-002",
+      "version": "1.0",
+      "metadata_source": {
+        "type": "markdown_front_matter",
+        "path": "data/documents/finance/FIN-002_v1.0.md"
+      },
+      "sample_identity": "simulated-enterprise-sample"
+    },
+    {
+      "source_path": "data/document_samples/source/HR-001_job_level.xlsx",
+      "format": "xlsx",
+      "document_id": "HR-001",
+      "version": "1.0",
+      "metadata_source": {
+        "type": "markdown_front_matter",
+        "path": "data/documents/hr/HR-001_v1.0.md"
+      },
+      "sample_identity": "simulated-enterprise-sample"
+    }
+  ]
+}

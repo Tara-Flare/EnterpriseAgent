@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE
+.idea/
+.vscode/
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs and demo runtime state
+logs/
+logs/demo/
+*.log
+*.pid
+
+# Model cache
+.cache/
+models/
+
+# Database/vector storage
+storage/
+qdrant_storage/
+mysql_data/
+
+# Build/dist
+build/
+dist/
+
+# Generated runtime data (re-create with scripts)
+data/structured/
+data/processed/
+data/document_samples/parsed/
+data/document_samples/chunks/
+data/document_samples/generated/
+evaluation/reports/
