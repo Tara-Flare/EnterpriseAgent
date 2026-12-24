@@ -21,15 +21,15 @@
 
 </details>
 
-## 核心实现
+## 核心能力
 
-| 能力 | 实现与源码 |
-| --- | --- |
-| 任务路由 | [路由器](src/enterpriseagent/agent/router.py)区分制度问答、单项查询和[多步决策](src/enterpriseagent/agent/agentic.py)。查年假余额时可以直接调用业务工具。 |
-| 多轮上下文 | [上下文处理](src/enterpriseagent/agent/context.py)根据追问更新城市、晚数和职级，区分假设条件与本人档案。 |
-| 混合检索 | [文档处理](src/enterpriseagent/rag/ingestion/)保留来源位置。[混合检索](src/enterpriseagent/rag/retrieval/hybrid.py)用 RRF 融合 Qdrant 向量检索和 BM25 结果，可启用重排。 |
-| 权限与溯源 | [业务工具](src/enterpriseagent/tools/business.py)校验员工访问范围。[原文预览](src/enterpriseagent/api/citation_preview.py)重新检查引用归属、文档权限和版本，支持 PDF、Excel、Word 和 Markdown。 |
-| 核验与执行轨迹 | 增强验证模式可调用[证据核验器](src/enterpriseagent/agent/verifier.py)检查回答并尝试修正。FastAPI 通过 [SSE](src/enterpriseagent/api/sse.py) 向 Streamlit 发送进度与结果。 |
+- **Agentic RAG：** 覆盖查询理解、检索、工具调用、证据整合与答案生成的完整流程。
+- **智能任务编排：** 基于 LangGraph 实现任务路由、多步规划、执行与动态上下文管理。
+- **混合检索：** Qdrant 向量检索 + BM25，通过 RRF 融合结果，支持 Reranker 重排。
+- **多格式文档处理：** 支持 PDF、Word、Excel、Markdown 解析，保留文档结构与原始证据位置。
+- **业务工具与权限控制：** 集成 MySQL 只读工具，实现员工身份校验、部门权限控制与业务数据查询。
+- **证据核验与执行追踪：** 支持回答验证与修正，通过 FastAPI SSE 实时展示 Agent 执行过程。
+
 
 ## 快速开始
 
